@@ -25,8 +25,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA, OUT = ROOT / "site/data", ROOT / "site/audio"
 MANIFEST = ROOT / "server/audio-manifest.json"
 CACHE = Path(os.environ.get("PIPER_VOICES", Path.home() / ".cache/piper-voices"))
-VOICES = {"m1": "thorsten-high", "m2": "karlsson-low", "f1": "kerstin-low", "f2": "eva_k-x_low", "f3": "ramona-low"}
+VOICES = {"m1": "thorsten-high", "m2": "karlsson-low", "f1": "kerstin-low", "f2": "eva_k-x_low"}
 SPEED = {"a1": 1.18, "a2": 1.1, "b1": 1.02}  # más alto = más despacio
+# Con menos variación, las voces «low» se entienden mejor (medido transcribiéndolas con Whisper).
+STABLE = {k: {"noise_scale": .4, "noise_w_scale": .5} for k in ("m2", "f1", "f2")}
 RATE = 22050
 _loaded = {}
 
@@ -49,7 +51,7 @@ def voice(key):
 
 def say(key, text, speed):
     v = voice(key)
-    parts = [np.concatenate([c.audio_float_array for c in v.synthesize(text, SynthesisConfig(length_scale=speed))])]
+    parts = [np.concatenate([c.audio_float_array for c in v.synthesize(text, SynthesisConfig(length_scale=speed, **STABLE.get(key, {})))])]
     x = np.concatenate(parts)
     sr = v.config.sample_rate
     if sr != RATE:
@@ -87,9 +89,7 @@ def jobs(level):
         for t, teil in enumerate(ex["sprechen"], 1):
             for i, step in enumerate(teil["steps"], 1):
                 if step.get("hear"):
-                    examiner = (level == "a1" and t == 1) or (level == "a2" and t == 2) or (level == "b1" and t == 3 and i == 2)
-                    who = "f2" if examiner else ("m1" if n % 2 else "f1")
-                    yield f"{level}/e{n}/s{t}-{i}.mp3", [(who, step["hear"])], .3, speed
+                    yield f"{level}/e{n}/s{t}-{i}.mp3", [("m1", step["hear"])], .3, speed  # la voz más clara: hay que entenderla para contestar
     for line in (DATA / level / "vocab.tsv").read_text().splitlines():
         if line.strip() and not line.startswith("#"):
             w, _, _, ex = line.split("|")
@@ -110,7 +110,7 @@ def main():
             wanted.add(rel)
             if a.only and (a.only == "words") != ("/w/" in rel):
                 continue
-            h = hashlib.sha1(json.dumps([[VOICES[v], t] for v, t in script] + [gap, speed], ensure_ascii=False).encode()).hexdigest()[:12]
+            h = hashlib.sha1(json.dumps([[VOICES[v], t, *STABLE.get(v, {}).values()] for v, t in script] + [gap, speed], ensure_ascii=False).encode()).hexdigest()[:12]
             if man.get(rel) != h or not (OUT / rel).exists():
                 todo.append((rel, script, gap, speed, h))
     print(f"{len(todo)} audios por generar", flush=True)
