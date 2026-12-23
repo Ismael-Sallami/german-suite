@@ -1,0 +1,54 @@
+[
+ {
+  "t": "Correo informal",
+  "tip": "Con amigos: du. Detrás del saludo va coma y la frase siguiente empieza en minúscula.",
+  "p": [
+   ["Liebe [Anna], / Lieber [Tim],", "Querida Anna, / Querido Tim,"],
+   ["vielen Dank für [die Einladung].", "muchas gracias por la invitación."],
+   ["Ich komme gern.", "Voy con mucho gusto."],
+   ["Leider kann ich [am Samstag] nicht kommen.", "Por desgracia no puedo ir el sábado."],
+   ["denn ich muss [arbeiten].", "porque tengo que trabajar."],
+   ["Was soll ich mitbringen?", "¿Qué llevo?"],
+   ["Hast du [im Mai] Zeit?", "¿Tienes tiempo en mayo?"],
+   ["Liebe Grüße", "Un abrazo, / Saludos,"]
+  ]
+ },
+ {
+  "t": "Correo formal",
+  "tip": "Con oficinas, hoteles y escuelas: Sie. La forma del texto vale un punto: no te dejes el saludo ni la despedida.",
+  "p": [
+   ["Sehr geehrte Damen und Herren,", "Estimados señores:"],
+   ["ich möchte [im Juli] [eine Woche] nach [Salzburg] fahren.", "quiero ir una semana a Salzburgo en julio."],
+   ["Was kostet [ein Doppelzimmer]?", "¿Cuánto cuesta una habitación doble?"],
+   ["Können Sie mir bitte Informationen schicken?", "¿Pueden enviarme información, por favor?"],
+   ["Ich brauche auch [einen Parkplatz].", "También necesito aparcamiento."],
+   ["Vielen Dank im Voraus.", "Gracias de antemano."],
+   ["Mit freundlichen Grüßen", "Atentamente,"]
+  ]
+ },
+ {
+  "t": "Presentarse",
+  "p": [
+   ["Ich heiße [Pablo Torres].", "Me llamo Pablo Torres."],
+   ["Ich bin [24] Jahre alt.", "Tengo 24 años."],
+   ["Ich komme aus [Spanien] und wohne in [Valencia].", "Soy de España y vivo en Valencia."],
+   ["Ich spreche [Spanisch] und ein bisschen [Deutsch].", "Hablo español y un poco de alemán."],
+   ["Ich bin [Student] von Beruf. / Ich arbeite als [Koch].", "Soy estudiante. / Trabajo de cocinero."],
+   ["In der Freizeit [lese] ich gern.", "En mi tiempo libre me gusta leer."]
+  ]
+ },
+ {
+  "t": "Pedir y reaccionar",
+  "tip": "Si no entiendes, pídelo otra vez. No quita puntos y es mejor que callarse.",
+  "p": [
+   ["Können Sie mir bitte [das Salz] geben?", "¿Me puede dar la sal, por favor?"],
+   ["Haben Sie vielleicht [einen Stift]?", "¿Tiene quizá un boli?"],
+   ["Ich hätte gern [ein Glas Wasser].", "Querría un vaso de agua."],
+   ["Ja, gern. Hier, bitte.", "Sí, claro. Aquí tiene."],
+   ["Natürlich, kein Problem.", "Por supuesto, sin problema."],
+   ["Tut mir leid, das geht nicht.", "Lo siento, no puede ser."],
+   ["Können Sie das bitte wiederholen?", "¿Puede repetirlo, por favor?"],
+   ["Wie bitte?", "¿Cómo dice?"]
+  ]
+ }
+]

@@ -1,0 +1,769 @@
+{
+ "level": "a1",
+ "n": 1,
+ "title": "Modelltest 1",
+ "hoeren": [
+  {
+   "es": "Conversaciones cortas",
+   "intro": "Escucha seis conversaciones cortas y elige a, b o c.",
+   "plays": 2,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "f1",
+       "Entschuldigung, wo finde ich Frau Berger?"
+      ],
+      [
+       "m1",
+       "Frau Berger? Die ist nicht mehr im ersten Stock. Sie hat jetzt Zimmer zweihundertzwölf, im zweiten Stock."
+      ],
+      [
+       "f1",
+       "Zweihundertzwölf. Vielen Dank!"
+      ],
+      [
+       "m1",
+       "Der Aufzug ist dort links."
+      ]
+     ],
+     "items": [
+      [
+       "Wo ist das Büro von Frau Berger?",
+       [
+        "Im Erdgeschoss",
+        "Im ersten Stock",
+        "Im zweiten Stock"
+       ],
+       2,
+       "„Sie hat jetzt Zimmer 212, im zweiten Stock.“ El primer piso era antes."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Guten Tag. Was kostet der Pullover hier?"
+      ],
+      [
+       "f2",
+       "Der blaue? Der kostet neununddreißig Euro."
+      ],
+      [
+       "m2",
+       "Hm, das ist mir zu teuer."
+      ],
+      [
+       "f2",
+       "Den grünen haben wir heute im Angebot. Der kostet nur neunzehn Euro."
+      ],
+      [
+       "m2",
+       "Gut, dann nehme ich den grünen."
+      ]
+     ],
+     "items": [
+      [
+       "Was kostet der grüne Pullover?",
+       [
+        "19 Euro",
+        "29 Euro",
+        "39 Euro"
+       ],
+       0,
+       "El azul cuesta 39; el verde está de oferta por 19."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Kommst du am Samstag mit ins Kino?"
+      ],
+      [
+       "m1",
+       "Samstag kann ich leider nicht, da arbeite ich."
+      ],
+      [
+       "f1",
+       "Und am Freitag?"
+      ],
+      [
+       "m1",
+       "Da bin ich beim Sport. Aber am Sonntag habe ich Zeit."
+      ],
+      [
+       "f1",
+       "Super, dann gehen wir am Sonntag."
+      ]
+     ],
+     "items": [
+      [
+       "Wann gehen die Freunde ins Kino?",
+       [
+        "Am Freitag",
+        "Am Sonntag",
+        "Am Samstag"
+       ],
+       1,
+       "Viernes: deporte. Sábado: trabajo. Quedan el domingo."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f2",
+       "Bitte schön, was möchten Sie trinken?"
+      ],
+      [
+       "m2",
+       "Haben Sie Apfelsaft?"
+      ],
+      [
+       "f2",
+       "Nein, leider nicht. Wir haben Orangensaft, Wasser und Tee."
+      ],
+      [
+       "m2",
+       "Dann bitte einen Tee mit Zitrone."
+      ],
+      [
+       "f2",
+       "Gern."
+      ]
+     ],
+     "items": [
+      [
+       "Was trinkt der Mann?",
+       [
+        "Apfelsaft",
+        "Orangensaft",
+        "Tee"
+       ],
+       2,
+       "No hay zumo de manzana, así que pide té con limón."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Fährst du mit dem Auto zur Arbeit?"
+      ],
+      [
+       "m1",
+       "Nein, das Auto ist kaputt. Diese Woche nehme ich den Bus."
+      ],
+      [
+       "f1",
+       "Und das Fahrrad?"
+      ],
+      [
+       "m1",
+       "Das ist mir im Winter zu kalt."
+      ]
+     ],
+     "items": [
+      [
+       "Wie fährt der Mann diese Woche zur Arbeit?",
+       [
+        "Mit dem Auto",
+        "Mit dem Bus",
+        "Mit dem Fahrrad"
+       ],
+       1,
+       "El coche está averiado y la bici le da frío."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Praxis Doktor Lang, guten Tag."
+      ],
+      [
+       "f2",
+       "Guten Tag, hier ist Weber. Ich brauche einen Termin."
+      ],
+      [
+       "m2",
+       "Geht es am Dienstag um halb elf?"
+      ],
+      [
+       "f2",
+       "Am Vormittag arbeite ich. Haben Sie auch nachmittags etwas?"
+      ],
+      [
+       "m2",
+       "Ja, um Viertel nach drei."
+      ],
+      [
+       "f2",
+       "Das passt gut. Danke!"
+      ]
+     ],
+     "items": [
+      [
+       "Wann hat Frau Weber einen Termin?",
+       [
+        "Um 15.15 Uhr",
+        "Um 10.30 Uhr",
+        "Um 14.45 Uhr"
+       ],
+       0,
+       "Viertel nach drei = 15.15. Las 10.30 las rechaza."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Avisos por megafonía",
+   "intro": "Escucha cuatro avisos. ¿La frase es correcta o falsa?",
+   "plays": 1,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "f1",
+       "Liebe Kundinnen und Kunden, unser Geschäft schließt in zehn Minuten. Bitte gehen Sie jetzt zur Kasse. Morgen sind wir ab acht Uhr wieder für Sie da."
+      ]
+     ],
+     "items": [
+      [
+       "Die Kunden sollen jetzt bezahlen.",
+       "rf",
+       true,
+       "„Bitte gehen Sie jetzt zur Kasse.“"
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Achtung am Gleis fünf. Der Zug nach Hamburg, Abfahrt vierzehn Uhr zwanzig, fährt heute von Gleis acht. Ich wiederhole: heute von Gleis acht."
+      ]
+     ],
+     "items": [
+      [
+       "Der Zug nach Hamburg fährt heute von Gleis fünf.",
+       "rf",
+       false,
+       "Hoy sale de la vía ocho."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Meine Damen und Herren, das Restaurant im Zug ist jetzt geöffnet. Sie finden es in Wagen sechs. Heute empfehlen wir Kartoffelsuppe."
+      ]
+     ],
+     "items": [
+      [
+       "Im Zug kann man jetzt etwas essen.",
+       "rf",
+       true,
+       "El restaurante está abierto, en el vagón seis."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Der kleine Paul sucht seine Mutter. Er ist vier Jahre alt und trägt eine rote Jacke. Paul wartet an der Information im Erdgeschoss."
+      ]
+     ],
+     "items": [
+      [
+       "Die Mutter wartet an der Information.",
+       "rf",
+       false,
+       "Es Paul quien espera en información; busca a su madre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Mensajes de teléfono",
+   "intro": "Escucha cinco mensajes de teléfono y elige a, b o c.",
+   "plays": 2,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "f1",
+       "Hallo Jan, hier ist Mia. Ich bin noch im Büro. Mein Zug fährt erst um sieben. Kannst du bitte Brot kaufen? Milch und Käse haben wir noch. Danke, bis später!"
+      ]
+     ],
+     "items": [
+      [
+       "Was soll Jan kaufen?",
+       [
+        "Milch",
+        "Brot",
+        "Käse"
+       ],
+       1,
+       "Leche y queso todavía hay."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Guten Tag, Frau Sommer. Hier ist die Autowerkstatt Klein. Ihr Auto ist fertig. Sie können es heute bis achtzehn Uhr abholen oder morgen ab sieben Uhr. Auf Wiederhören."
+      ]
+     ],
+     "items": [
+      [
+       "Bis wann ist die Werkstatt heute offen?",
+       [
+        "Bis 18 Uhr",
+        "Bis 17 Uhr",
+        "Bis 19 Uhr"
+       ],
+       0,
+       "„Heute bis achtzehn Uhr.“ Las siete es la apertura de mañana."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f2",
+       "Hallo Tom, hier ist Lea. Wir treffen uns morgen nicht am Bahnhof. Dort ist es immer so voll. Komm bitte direkt zum Museum, ich warte am Eingang. Danach gehen wir ins Café."
+      ]
+     ],
+     "items": [
+      [
+       "Wo treffen sich Tom und Lea?",
+       [
+        "Am Bahnhof",
+        "Im Café",
+        "Am Museum"
+       ],
+       2,
+       "No en la estación: directamente en el museo. El café es después."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Hallo Oma, hier ist Felix. Danke für das Geschenk! Das Buch habe ich schon gelesen, es war toll. Am Sonntag kommen wir zu dir und bringen einen Kuchen mit."
+      ]
+     ],
+     "items": [
+      [
+       "Was hat Felix bekommen?",
+       [
+        "Einen Kuchen",
+        "Ein Buch",
+        "Ein Spiel"
+       ],
+       1,
+       "El libro es el regalo; el bizcocho lo llevan ellos."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Guten Tag, Herr Novak, hier ist die Sprachschule. Ihr Deutschkurs beginnt nicht am ersten März, sondern am achten März. Die Uhrzeit bleibt gleich: neun Uhr. Bitte rufen Sie uns an."
+      ]
+     ],
+     "items": [
+      [
+       "Wann beginnt der Kurs?",
+       [
+        "Am 8. März",
+        "Am 1. März",
+        "Am 9. März"
+       ],
+       0,
+       "„Nicht am ersten, sondern am achten.“ El nueve es la hora."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lesen": [
+  {
+   "es": "Dos cartas o correos",
+   "intro": "Lee los dos textos. ¿Las frases son correctas o falsas?",
+   "blocks": [
+    {
+     "text": "Liebe Marta,\n\nwie geht es dir? Ich bin vor zwei Wochen nach Leipzig umgezogen. Meine Wohnung ist klein, aber schön: zwei Zimmer, Küche, Bad und ein Balkon. Einen Garten habe ich leider nicht. Die Arbeit in der neuen Firma macht Spaß und die Kollegen sind nett.\n\nHast du im Mai Zeit? Dann ist es hier warm und wir können am See schwimmen. Du kannst bei mir schlafen.\n\nLiebe Grüße\nPaula",
+     "style": "mail",
+     "items": [
+      [
+       "Paula wohnt jetzt in einer neuen Stadt.",
+       "rf",
+       true,
+       "„Ich bin vor zwei Wochen nach Leipzig umgezogen.“"
+      ],
+      [
+       "Paula hat eine Wohnung mit Garten.",
+       "rf",
+       false,
+       "Tiene balcón, pero no jardín."
+      ],
+      [
+       "Marta soll im Mai kommen.",
+       "rf",
+       true,
+       "„Hast du im Mai Zeit?“"
+      ]
+     ]
+    },
+    {
+     "text": "Sehr geehrter Herr Kaya,\n\nvielen Dank für Ihre Anfrage. Wir haben noch Plätze in zwei Tenniskursen für Anfänger. Der Abendkurs ist immer mittwochs von 19 bis 20 Uhr. Er dauert sechs Wochen und kostet 90 Euro. Der Wochenendkurs ist teurer: Er kostet 120 Euro. Bälle bekommen Sie bei uns, bitte bringen Sie Sportschuhe mit.\n\nMit freundlichen Grüßen\nSportverein Nord",
+     "style": "mail",
+     "items": [
+      [
+       "Herr Kaya möchte Deutsch lernen.",
+       "rf",
+       false,
+       "Quiere jugar al tenis: pregunta por el Tenniskurs."
+      ],
+      [
+       "Der Kurs am Abend kostet 90 Euro.",
+       "rf",
+       true,
+       "„Der Abendkurs kostet 90 Euro.“ El de fin de semana, 120."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Elegir la web adecuada",
+   "intro": "Lee cada situación y las dos webs. ¿Dónde encuentras la información?",
+   "blocks": [
+    {
+     "text": "www.koeln-sehen.example\nStadtplan · Museen · Restaurants · Hotels\n\nwww.bahn-info.example\nFahrpläne · Fahrkarten · Züge heute und morgen",
+     "style": "web",
+     "items": [
+      [
+       "Sie sind in Köln und möchten morgen früh mit dem Zug nach Bonn fahren. Sie suchen die Uhrzeit.",
+       [
+        "www.koeln-sehen.example",
+        "www.bahn-info.example"
+       ],
+       1,
+       "Horarios: Fahrpläne."
+      ]
+     ]
+    },
+    {
+     "text": "www.zweite-hand.example\nMöbel, Fahrräder, Bücher: gebraucht und billig\n\nwww.moebel-neu.example\nNeue Tische und Stühle · Lieferung nach Hause",
+     "style": "web",
+     "items": [
+      [
+       "Sie möchten einen gebrauchten Tisch kaufen.",
+       [
+        "www.zweite-hand.example",
+        "www.moebel-neu.example"
+       ],
+       0,
+       "gebraucht = de segunda mano."
+      ]
+     ]
+    },
+    {
+     "text": "www.stadtbad.example\nÖffnungszeiten · Preise · Kurse für Kinder ab 6\n\nwww.see-hotel.example\nZimmer mit Blick auf den See · Schwimmbad für Gäste",
+     "style": "web",
+     "items": [
+      [
+       "Ihr Kind ist acht Jahre alt und möchte schwimmen lernen.",
+       [
+        "www.stadtbad.example",
+        "www.see-hotel.example"
+       ],
+       0,
+       "Cursos para niños desde 6 años."
+      ]
+     ]
+    },
+    {
+     "text": "www.pasta-kochen.example\nRezepte aus Italien · Kochen für Freunde\n\nwww.da-gianni.example\nSpeisekarte · Tisch reservieren · Mo Ruhetag",
+     "style": "web",
+     "items": [
+      [
+       "Sie möchten am Samstag mit Freunden italienisch essen und einen Tisch reservieren.",
+       [
+        "www.pasta-kochen.example",
+        "www.da-gianni.example"
+       ],
+       1,
+       "Cierra los lunes; el sábado se puede reservar."
+      ]
+     ]
+    },
+    {
+     "text": "www.wetter-heute.example\nWetter in Deutschland · 7-Tage-Vorschau\n\nwww.muenchen-am-wochenende.example\nKonzerte · Märkte · Feste",
+     "style": "web",
+     "items": [
+      [
+       "Sie wollen wissen: Regnet es am Wochenende in München?",
+       [
+        "www.wetter-heute.example",
+        "www.muenchen-am-wochenende.example"
+       ],
+       0,
+       "Previsión a siete días."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Carteles",
+   "intro": "Lee los carteles. ¿La frase es correcta o falsa?",
+   "blocks": [
+    {
+     "title": "An der Tür der Bäckerei",
+     "text": "Heute ab 14 Uhr geschlossen.\nMorgen sind wir wieder ab 6 Uhr für Sie da.",
+     "style": "sign",
+     "items": [
+      [
+       "Sie können heute um 15 Uhr Brot kaufen.",
+       "rf",
+       false,
+       "Hoy cierra a las 14."
+      ]
+     ]
+    },
+    {
+     "title": "Im Park",
+     "text": "Fahrradfahren verboten!\nBitte schieben Sie Ihr Rad.",
+     "style": "sign",
+     "items": [
+      [
+       "Sie dürfen hier mit dem Fahrrad fahren.",
+       "rf",
+       false,
+       "verboten: prohibido."
+      ]
+     ]
+    },
+    {
+     "title": "In der Sprachschule",
+     "text": "Der Kurs A1 (Frau Lind) ist heute in Raum 12, nicht in Raum 7.",
+     "style": "sign",
+     "items": [
+      [
+       "Der Kurs von Frau Lind ist heute in einem anderen Raum.",
+       "rf",
+       true,
+       "Hoy es en el aula 12."
+      ]
+     ]
+    },
+    {
+     "title": "An der Haltestelle",
+     "text": "Linie 4 fährt am Sonntag nicht.\nBitte nehmen Sie die Linie 6.",
+     "style": "sign",
+     "items": [
+      [
+       "Am Sonntag fährt die Linie 6.",
+       "rf",
+       true,
+       "La 4 no circula; hay que coger la 6."
+      ]
+     ]
+    },
+    {
+     "title": "Im Restaurant",
+     "text": "Mittagsmenü Mo–Fr 11.30–14 Uhr\nSuppe, Hauptgericht und ein Getränk: 11 Euro",
+     "style": "sign",
+     "items": [
+      [
+       "Das Mittagsmenü gibt es auch am Samstag.",
+       "rf",
+       false,
+       "Mo–Fr: de lunes a viernes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "es": "Formulario",
+   "type": "form",
+   "intro": "Lee el texto y completa los cinco datos que faltan en el formulario.",
+   "text": "Ihre Freundin Elena Rossi möchte in Berlin einen Deutschkurs machen. Sie kommt aus Italien und ist am 14. Mai 1999 in Turin geboren. Elena wohnt in der Gartenstraße 22 in 10115 Berlin. Sie arbeitet als Kellnerin, deshalb kann sie nur am Abend lernen. Sie möchte bar bezahlen.\n\nHelfen Sie Elena und füllen Sie das Formular aus.",
+   "title": "Anmeldung zum Deutschkurs",
+   "fields": [
+    [
+     "Familienname:",
+     "Rossi",
+     0
+    ],
+    [
+     "Vorname:",
+     "Elena",
+     0
+    ],
+    [
+     "Geburtsort:",
+     "Turin",
+     1
+    ],
+    [
+     "Staatsangehörigkeit / Land:",
+     [
+      "Italien",
+      "italienisch"
+     ],
+     1
+    ],
+    [
+     "Straße, Hausnummer:",
+     "Gartenstraße 22",
+     0
+    ],
+    [
+     "Postleitzahl:",
+     "10115",
+     1
+    ],
+    [
+     "Beruf:",
+     "Kellnerin",
+     1
+    ],
+    [
+     "Kurszeit (Vormittag / Abend):",
+     [
+      "Abend",
+      "am Abend"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "es": "Correo corto",
+   "type": "write",
+   "intro": "Escribe un correo corto.",
+   "prompt": "Sie möchten im Juli Urlaub in Salzburg machen. Schreiben Sie an die Touristeninformation.",
+   "points": [
+    "Warum schreiben Sie?",
+    "Fragen Sie nach Hotels: Preis?",
+    "Bitten Sie um Informationen über die Stadt (Kultur, Musik)."
+   ],
+   "words": [
+    30,
+    30
+   ],
+   "model": "Sehr geehrte Damen und Herren,\n\nich möchte im Juli eine Woche Urlaub in Salzburg machen. Ich suche ein kleines Hotel im Zentrum. Was kostet ein Doppelzimmer? Können Sie mir bitte auch Informationen über Museen und Konzerte schicken?\n\nVielen Dank!\n\nMit freundlichen Grüßen\nCarmen Ruiz"
+  }
+ ],
+ "sprechen": [
+  {
+   "es": "Presentarse",
+   "intro": "Te presentas con ayuda de las palabras de la tarjeta. Después te piden deletrear una palabra y decir un número.",
+   "steps": [
+    {
+     "do": "Preséntate. Di al menos cinco cosas.",
+     "sec": 60,
+     "model": "Guten Tag. Ich heiße Pablo Torres. Ich bin 24 Jahre alt und komme aus Spanien. Ich wohne in Valencia. Ich spreche Spanisch, Englisch und ein bisschen Deutsch. Ich bin Student. Mein Hobby ist Fußball.",
+     "hear": "Guten Tag. Würden Sie sich bitte vorstellen?",
+     "show": "Name?\nAlter?\nLand?\nWohnort?\nSprachen?\nBeruf?\nHobby?"
+    },
+    {
+     "do": "Deletrea.",
+     "sec": 25,
+     "model": "T – O – R – R – E – S",
+     "hear": "Danke. Wie schreibt man Ihren Familiennamen? Buchstabieren Sie bitte."
+    },
+    {
+     "do": "Di el número cifra a cifra. Puedes inventarlo.",
+     "sec": 25,
+     "model": "Meine Nummer ist null eins sieben sechs, drei vier acht, neun zwei.",
+     "hear": "Und wie ist Ihre Telefonnummer?"
+    }
+   ]
+  },
+  {
+   "es": "Preguntar y responder",
+   "intro": "Preguntas a tu compañero con la palabra de la tarjeta y luego respondes a su pregunta.",
+   "steps": [
+    {
+     "do": "Haz una pregunta a tu compañero con esta tarjeta.",
+     "sec": 20,
+     "model": "Was essen Sie zum Frühstück?",
+     "show": "Thema: Essen und Trinken\n\nFrühstück"
+    },
+    {
+     "do": "Tu compañero te pregunta. Responde.",
+     "sec": 20,
+     "model": "Ja, sehr gern. Ich trinke jeden Morgen zwei Tassen Kaffee mit Milch.",
+     "hear": "Trinken Sie gern Kaffee?"
+    },
+    {
+     "do": "Haz una pregunta a tu compañero con esta tarjeta.",
+     "sec": 20,
+     "model": "Machen Sie am Wochenende Sport?",
+     "show": "Thema: Wochenende\n\nSport"
+    },
+    {
+     "do": "Tu compañero te pregunta. Responde.",
+     "sec": 20,
+     "model": "Am Sonntag stehe ich um zehn Uhr auf.",
+     "hear": "Wann stehen Sie am Sonntag auf?"
+    }
+   ]
+  },
+  {
+   "es": "Pedir y reaccionar",
+   "intro": "Pides algo a tu compañero con la tarjeta y luego reaccionas a lo que te pide él.",
+   "steps": [
+    {
+     "do": "Pide algo con esta tarjeta.",
+     "sec": 20,
+     "model": "Können Sie bitte das Fenster zumachen? Mir ist kalt.",
+     "show": "Fenster (zu)"
+    },
+    {
+     "do": "Tu compañero te pide algo. Reacciona.",
+     "sec": 20,
+     "model": "Ja, natürlich. Hier, bitte.",
+     "hear": "Haben Sie einen Stift für mich?"
+    },
+    {
+     "do": "Pide algo con esta tarjeta.",
+     "sec": 20,
+     "model": "Kann ich bitte ein Glas Wasser haben?",
+     "show": "Glas Wasser"
+    },
+    {
+     "do": "Tu compañero te pide algo. Reacciona.",
+     "sec": 20,
+     "model": "Oh, Entschuldigung. Ja, sofort.",
+     "hear": "Hier ist es sehr laut. Können Sie bitte das Radio ausmachen?"
+    }
+   ]
+  }
+ ]
+}
