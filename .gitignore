@@ -1,0 +1,11 @@
+.DS_Store
+*.swp
+.idea/
+.vscode/
+node_modules/
+*.log
+__pycache__/
+server/.venv/
+server/data/
+.claude/
+.playwright-mcp/
