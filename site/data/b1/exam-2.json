@@ -1,0 +1,478 @@
+{
+ "level": "b1",
+ "n": 2,
+ "title": "Modelltest 2",
+ "lesen": [
+  {
+   "es": "Blog o correo personal",
+   "intro": "Lee el texto. ¿Las frases son correctas o falsas?",
+   "blocks": [
+    {
+     "text": "Liebe Carmen,\n\ndu hast mich gefragt, wie es mir in meinem Jahr auf dem Bauernhof geht. Setz dich hin, das wird eine lange Mail!\n\nAlso: Nach dem Studium wusste ich nicht, was ich wollte. Alle meine Freunde fingen bei großen Firmen an. Ich hatte sogar schon einen Vertrag, aber zwei Tage vor dem Start habe ich abgesagt. Meine Eltern waren entsetzt. Heute sagen sie, dass es die richtige Entscheidung war, aber damals haben wir uns wochenlang gestritten.\n\nDer Hof liegt im Allgäu, auf fast tausend Metern. Ich stehe um fünf Uhr auf und helfe bei den Kühen. Früher war ich ein Langschläfer, erinnerst du dich? Seltsamerweise macht mir das frühe Aufstehen nichts mehr aus. Schlimmer ist der Rücken, denn die Arbeit ist wirklich schwer. Geld bekomme ich kaum, dafür wohne und esse ich umsonst.\n\nMit der Familie Gruber verstehe ich mich sehr gut. Nur ihren Dialekt habe ich am Anfang überhaupt nicht verstanden, obwohl ich doch Deutsch studiert habe! Oma Gruber hat dann extra für mich langsam gesprochen. Inzwischen rede ich selbst schon ein bisschen so wie sie, und meine Schwester lacht am Telefon über mich.\n\nIm Winter war es manchmal einsam. Einmal lag so viel Schnee, dass wir vier Tage nicht ins Dorf konnten. Da habe ich angefangen, Käse zu machen, und stell dir vor: Mein Käse wird jetzt auf dem Markt verkauft!\n\nIm September ist das Jahr zu Ende. Ich hatte vor, danach wieder in die Stadt zu ziehen. Aber jetzt haben mir die Grubers angeboten, noch ein Jahr zu bleiben, und ich habe sofort Ja gesagt. Komm mich besuchen, bevor es wieder schneit!\n\nAlles Liebe\nVeronika",
+     "style": "mail",
+     "items": [
+      ["Veronika hat nach dem Studium kurz bei einer großen Firma gearbeitet.", "rf", false, "Renunció dos días antes de empezar."],
+      ["Ihre Eltern sehen Veronikas Entscheidung heute positiv.", "rf", true, "„Heute sagen sie, dass es die richtige Entscheidung war.“"],
+      ["Am schwersten fällt Veronika das frühe Aufstehen.", "rf", false, "Eso ya no le importa; lo peor es la espalda."],
+      ["Veronika muss für ihr Zimmer nichts bezahlen.", "rf", true, "„Wohne und esse ich umsonst.“"],
+      ["Oma Gruber hat Veronika beim Verstehen geholfen.", "rf", true, "Le hablaba despacio."],
+      ["Veronika zieht im September in die Stadt.", "rf", false, "Era el plan, pero se queda otro año."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Dos artículos de prensa",
+   "intro": "Lee los dos textos y elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Lesen statt warten",
+     "text": "In den Wartezimmern der Klinik am Steinberg liegen seit Kurzem keine alten Zeitschriften mehr. Stattdessen stehen dort kleine Automaten, die auf Knopfdruck eine Kurzgeschichte ausdrucken. Man kann wählen, ob man eine, drei oder fünf Minuten lesen möchte. Das Papier sieht aus wie ein langer Kassenzettel und kostet nichts.\n\nDie Idee stammt aus Frankreich, wo solche Geräte in Bahnhöfen stehen. Klinikchefin Dr. Pauli hat sie dort im Urlaub entdeckt. „Die meisten Patienten schauen beim Warten aufs Handy und lesen nach, welche schlimmen Krankheiten sie haben könnten. Eine Geschichte lenkt ab“, sagt sie.\n\nDie Texte kommen von Autorinnen und Autoren aus der Region. Geld bekommen sie dafür nicht, aber unter jeder Geschichte stehen ihr Name und eine Internetadresse. In den ersten zwei Monaten wurden über 9000 Geschichten gedruckt. Nur ein Wunsch wird immer wieder genannt: Die Schrift dürfte etwas größer sein.",
+     "style": "article",
+     "items": [
+      ["In diesem Text geht es um …", ["ein neues Angebot für wartende Patienten.", "eine Ausstellung in einer Klinik.", "eine Buchhandlung im Bahnhof."], 0, "Cuentos en la sala de espera."],
+      ["Dr. Pauli möchte, dass die Patienten …", ["mehr über Krankheiten wissen.", "an etwas anderes denken.", "eigene Texte schreiben."], 1, "„Eine Geschichte lenkt ab“: distrae."],
+      ["Was finden manche Patienten nicht so gut?", ["Die Geschichten sind zu lang.", "Man muss bezahlen.", "Die Buchstaben sind zu klein."], 2, "Piden letra más grande."]
+     ]
+    },
+    {
+     "title": "Ein Dorf macht das Licht aus",
+     "text": "Wer nachts durch Eichbach geht, braucht eine Taschenlampe: Seit Januar werden dort um 23 Uhr alle Straßenlampen ausgeschaltet. Der Grund war zunächst das Geld. Rund 14 000 Euro Stromkosten im Jahr wollte die Gemeinde sparen.\n\nDoch dann passierte etwas Unerwartetes. Weil man über Eichbach nun die Sterne so gut sehen kann wie an kaum einem anderen Ort der Region, kommen an den Wochenenden Besucher aus der ganzen Umgebung. Der Gasthof, der fast geschlossen worden wäre, ist wieder ausgebucht, und eine Lehrerin bietet Sternführungen an.\n\nVor Beginn hatten viele Einwohner befürchtet, dass es mehr Einbrüche geben würde. Laut Polizei ist das nicht passiert. Eine Ausnahme gibt es allerdings: An der Hauptstraße bleibt es hell, weil dort nachts Lastwagen fahren. Der Gemeinderat entscheidet im Herbst, ob die Regelung bleibt. Bürgermeisterin Kolb rechnet mit einer klaren Mehrheit dafür.",
+     "style": "article",
+     "items": [
+      ["Warum wurde das Licht zuerst ausgeschaltet?", ["Um Touristen anzulocken", "Um Kosten zu senken", "Um Tiere zu schützen"], 1, "14 000 euros al año de luz."],
+      ["Was war eine Folge der Dunkelheit?", ["Der Gasthof hat mehr Gäste.", "Es gab mehr Einbrüche.", "Die Lastwagen fahren woanders."], 0, "Vuelve a estar lleno."],
+      ["Die Bürgermeisterin glaubt, dass …", ["die Lampen im Herbst wieder brennen.", "die Einwohner dagegen sind.", "die Lampen nachts weiter ausbleiben."], 2, "Cuenta con una mayoría clara a favor de mantenerlo."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Anuncios y situaciones",
+   "intro": "Lee las situaciones y los anuncios. ¿Qué anuncio le va a cada persona? Cada anuncio se usa una vez como mucho. Para una situación no hay anuncio: marca 0.",
+   "none": "0",
+   "options": [
+    {
+     "k": "a",
+     "title": "Hofladen Sonnberg",
+     "text": "Obst, Gemüse und Eier direkt vom Bauern. Mo–Sa 9–18 Uhr. Kinder dürfen die Tiere füttern."
+    },
+    {
+     "k": "b",
+     "title": "Lieferdienst Grüne Kiste",
+     "text": "Jede Woche frisches Bio-Gemüse bis an Ihre Haustür. Ab 19 Euro, jederzeit kündbar."
+    },
+    {
+     "k": "c",
+     "title": "Kochschule Pfeffer",
+     "text": "Vegetarisch kochen lernen an einem Abend. Kleine Gruppen, Getränke inklusive. 75 Euro pro Person."
+    },
+    {
+     "k": "d",
+     "title": "Restaurant Seeterrasse",
+     "text": "Feiern Sie bei uns! Räume für 20 bis 120 Personen, Menüs nach Wunsch, Parkplätze am Haus."
+    },
+    {
+     "k": "e",
+     "title": "Backstube Emmerich",
+     "text": "Glutenfreie Brote und Kuchen. Auf Bestellung auch Hochzeitstorten. Täglich ab 7 Uhr."
+    },
+    {
+     "k": "f",
+     "title": "Mittagstisch im Stadtteilhaus",
+     "text": "Für Seniorinnen und Senioren: Essen in Gesellschaft, montags bis freitags um 12 Uhr. 5 Euro."
+    },
+    {
+     "k": "g",
+     "title": "Koch für zu Hause",
+     "text": "Profikoch kommt zu Ihnen, kocht und räumt danach die Küche auf. Für 2 bis 10 Gäste."
+    },
+    {
+     "k": "h",
+     "title": "Imbiss Bosporus",
+     "text": "Döner, Falafel, Salate. Auch nachts bis 3 Uhr geöffnet. Direkt am Bahnhof.",
+     "ex": true
+    },
+    {
+     "k": "i",
+     "title": "Gebrauchte Küchengeräte",
+     "text": "Herde, Kühlschränke, Spülmaschinen, geprüft und mit einem Jahr Garantie. Lieferung möglich."
+    },
+    {
+     "k": "j",
+     "title": "Pilze sammeln mit Experten",
+     "text": "Zwei Stunden im Wald: Welche Pilze kann man essen? Samstags im Herbst, 12 Euro."
+    }
+   ],
+   "blocks": [
+    {
+     "items": [
+      ["Herr Vogel, 78, ist oft allein und möchte mittags nicht mehr selbst kochen.", "f", "Comida en compañía para mayores."],
+      ["Nadja hat ihren 10. Hochzeitstag. Sie möchte mit ihrem Mann zu Hause besonders gut essen, aber nicht in der Küche stehen.", "g", "El cocinero va a casa, desde 2 personas."],
+      ["Ben sucht für seine erste Wohnung einen billigen Kühlschrank.", "i", "Electrodomésticos usados."],
+      ["Frau Özkan verträgt kein Mehl aus Weizen und braucht eine Geburtstagstorte.", "e", "Tartas sin gluten por encargo."],
+      ["Die Familie Roth möchte ihren Kindern zeigen, wo das Essen herkommt.", "a", "En la granja pueden dar de comer a los animales."],
+      ["Carlo möchte lernen, wie man richtig gut Fleisch grillt.", "x", "El curso de cocina es vegetariano."],
+      ["Sina möchte gesund essen, hat aber keine Zeit, einkaufen zu gehen.", "b", "Verdura a domicilio cada semana."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Opiniones a favor o en contra",
+   "intro": "En una revista se debate: «¿Debería empezar el inglés ya en la guardería?». Lee los comentarios. ¿Está la persona a favor?",
+   "blocks": [
+    {
+     "title": "Agnes, 41",
+     "text": "Unser Sohn hat mit vier angefangen, englische Lieder zu singen. Er merkt gar nicht, dass er lernt. Ich wünschte, das hätte es zu meiner Zeit auch gegeben.",
+     "style": "mail",
+     "items": [
+      ["Agnes, 41: Ist die Person für Englisch im Kindergarten?", "jn", true, "Desea haberlo tenido ella."]
+     ]
+    },
+    {
+     "title": "Rüdiger, 58",
+     "text": "Kinder sollen in diesem Alter spielen, klettern und schmutzig werden. Für Vokabeln haben sie später noch zwölf Schuljahre Zeit.",
+     "style": "mail",
+     "items": [
+      ["Rüdiger, 58: Ist die Person für Englisch im Kindergarten?", "jn", false, "Que jueguen; ya habrá tiempo."]
+     ]
+    },
+    {
+     "title": "Filiz, 33",
+     "text": "Bei uns zu Hause wird Türkisch gesprochen. Viele meinten, noch eine Sprache sei zu viel für meine Tochter. Das war Unsinn: Sie wechselt problemlos zwischen drei Sprachen. Kinder können mehr, als wir denken.",
+     "style": "mail",
+     "items": [
+      ["Filiz, 33: Ist die Person für Englisch im Kindergarten?", "jn", true, "Rebate a quienes lo ven excesivo."]
+     ]
+    },
+    {
+     "title": "Carsten, 47",
+     "text": "Ich bin Erzieher. Die Idee klingt schön, aber wer soll das machen? Wir haben schon jetzt zu wenig Personal, und kaum jemand von uns spricht gut genug Englisch. Schlechtes Englisch hilft keinem.",
+     "style": "mail",
+     "items": [
+      ["Carsten, 47: Ist die Person für Englisch im Kindergarten?", "jn", false, "No hay personal preparado."]
+     ]
+    },
+    {
+     "title": "Ilona, 29",
+     "text": "Man muss es ja nicht Unterricht nennen. Zehn Minuten am Tag, ein Spiel, ein Bilderbuch: Das macht Spaß und schadet nicht. Mehr davon, bitte!",
+     "style": "mail",
+     "items": [
+      ["Ilona, 29: Ist die Person für Englisch im Kindergarten?", "jn", true, "„Mehr davon, bitte!“"]
+     ]
+    },
+    {
+     "title": "Dieter, 64",
+     "text": "Meine Enkelin kann auf Englisch bis zwanzig zählen, aber ihre Schuhe kann sie nicht binden. Da stimmt doch etwas nicht. Erst kommen die wichtigen Dinge.",
+     "style": "mail",
+     "items": [
+      ["Dieter, 64: Ist die Person für Englisch im Kindergarten?", "jn", false, "Hay otras prioridades."]
+     ]
+    },
+    {
+     "title": "Yvonne, 36",
+     "text": "Früher dachte ich, das sei nur etwas für ehrgeizige Eltern. Dann hatte unsere Gruppe eine Praktikantin aus Irland, und die Kinder waren begeistert. Seitdem setze ich mich dafür ein, dass es weitergeht.",
+     "style": "mail",
+     "items": [
+      ["Yvonne, 36: Ist die Person für Englisch im Kindergarten?", "jn", true, "Cambió de idea y ahora lo impulsa."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Normas y reglamentos",
+   "intro": "Lee las tareas y el texto. Elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Teilnahmebedingungen: Ferienwohnung Haus Möwe",
+     "text": "Buchung: Die Buchung ist gültig, sobald Sie unsere Bestätigung per E-Mail erhalten haben. Bitte überweisen Sie innerhalb von sieben Tagen 20 Prozent des Preises. Den Rest bezahlen Sie spätestens zwei Wochen vor der Anreise.\n\nAn- und Abreise: Die Wohnung steht Ihnen am Anreisetag ab 16 Uhr zur Verfügung. Den Schlüssel finden Sie in einem Kasten neben der Tür, den Code schicken wir Ihnen am Tag vorher. Am Abreisetag verlassen Sie die Wohnung bitte bis 10 Uhr.\n\nHaustiere: Ein kleiner Hund ist nach Absprache erlaubt und kostet 8 Euro pro Nacht. Andere Tiere dürfen nicht mitgebracht werden.\n\nReinigung: Die Endreinigung ist im Preis enthalten. Bitte spülen Sie trotzdem das Geschirr und bringen Sie den Müll weg. Bettwäsche ist vorhanden, Handtücher bringen Sie bitte selbst mit.\n\nRücktritt: Bis 30 Tage vor der Anreise können Sie kostenlos zurücktreten. Danach müssen Sie die Hälfte des Preises zahlen, bei weniger als 7 Tagen den vollen Preis. Wir empfehlen deshalb eine Reiseversicherung.\n\nSchäden: Wenn etwas kaputtgeht, sagen Sie uns bitte Bescheid. Kleinigkeiten wie ein Glas berechnen wir nicht.",
+     "style": "article",
+     "items": [
+      ["Nach der Bestätigung muss man zuerst …", ["den ganzen Preis bezahlen.", "einen Teil des Preises bezahlen.", "den Schlüssel abholen."], 1, "20 % en siete días."],
+      ["Haustiere sind …", ["generell verboten.", "immer kostenlos.", "nur in bestimmten Fällen erlaubt."], 2, "Un perro pequeño, previo acuerdo."],
+      ["Die Gäste müssen selbst mitbringen:", ["Handtücher", "Bettwäsche", "Geschirr"], 0, "Hay ropa de cama, pero no toallas."],
+      ["Wer zwei Wochen vor der Anreise absagt, …", ["bezahlt nichts.", "bezahlt 50 Prozent.", "bezahlt alles."], 1, "Entre 30 y 7 días: la mitad."]
+     ]
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "es": "Cinco textos cortos",
+   "intro": "Escucha cinco textos cortos. Hay dos preguntas para cada uno.",
+   "plays": 2,
+   "preview": 10,
+   "blocks": [
+    {
+     "script": [
+      ["m1", "Hallo Frau Lehmann, hier spricht Tischlerei Holzmann. Ihr Regal ist fertig, und es ist wirklich schön geworden. Leider ist unser Lieferwagen in der Werkstatt, wir können es also erst nächste Woche bringen. Wenn Sie es früher brauchen, können Sie es auch selbst abholen. Dann ziehen wir die Lieferkosten natürlich ab."]
+     ],
+     "items": [
+      ["Das Regal ist noch nicht fertig.", "rf", false, "Está listo; lo que falla es la furgoneta."],
+      ["Was passiert, wenn Frau Lehmann das Regal selbst holt?", ["Sie bezahlt weniger.", "Sie muss bis nächste Woche warten.", "Sie braucht einen Lieferwagen von der Tischlerei."], 0, "Descuentan el transporte."]
+     ]
+    },
+    {
+     "script": [
+      ["f1", "Achtung, eine wichtige Durchsage! Aus der Halle drei wurde eine Tasche mit einem Fotoapparat gestohlen. Wenn Sie etwas gesehen haben, melden Sie sich bitte beim Sicherheitspersonal am Haupteingang. Und lassen Sie Ihr Gepäck nie unbeaufsichtigt. Schließfächer finden Sie neben den Toiletten."]
+     ],
+     "items": [
+      ["Jemand hat eine Tasche verloren.", "rf", false, "gestohlen: la han robado."],
+      ["Wohin sollen Zeugen gehen?", ["In die Halle drei", "Zu den Schließfächern", "Zum Haupteingang"], 2, "Al personal de seguridad de la entrada."]
+     ]
+    },
+    {
+     "script": [
+      ["m2", "Hallo Miriam, ich bin's, Oskar. Danke für deine Nachricht. Ich komme gern mit zum Konzert, aber ich möchte vorher wissen, was die Karte kostet. Letztes Mal waren es sechzig Euro, das ist mir im Moment zu viel. Unter vierzig bin ich dabei. Sag mir bitte bis morgen Mittag Bescheid, denn dann muss ich meinen Dienstplan abgeben."]
+     ],
+     "items": [
+      ["Oskar hat keine Lust auf das Konzert.", "rf", false, "Va encantado si el precio es razonable."],
+      ["Für Oskar ist wichtig, …", ["wie viel die Karte kostet.", "welche Band spielt.", "wer noch mitkommt."], 0, "Menos de 40 euros."]
+     ]
+    },
+    {
+     "script": [
+      ["f2", "Und jetzt das Wetter. Die Hitze der letzten Tage geht zu Ende. Heute Nachmittag ziehen von Westen Gewitter auf, örtlich mit starkem Wind. Am Abend kühlt es auf achtzehn Grad ab. Morgen wechseln sich Sonne und Wolken ab, es bleibt aber trocken. Zum Wochenende hin wird es dann wieder wärmer."]
+     ],
+     "items": [
+      ["Heute kann es noch regnen.", "rf", true, "Tormentas por la tarde."],
+      ["Wie wird das Wetter morgen?", ["Sehr heiß", "Windig mit Gewittern", "Wechselhaft, aber ohne Regen"], 2, "Sol y nubes, seco."]
+     ]
+    },
+    {
+     "script": [
+      ["m1", "Willkommen bei der Gemeinschaftspraxis am Park. Zurzeit sind alle Leitungen besetzt. Wenn Sie ein Rezept brauchen, drücken Sie bitte die Eins und sprechen Sie Ihren Namen auf Band. Sie können das Rezept ab dem nächsten Werktag abholen. Für Termine nutzen Sie am besten unsere Webseite. In dringenden Fällen bleiben Sie bitte in der Leitung."]
+     ],
+     "items": [
+      ["Man kann Termine im Internet machen.", "rf", true, "„Nutzen Sie am besten unsere Webseite.“"],
+      ["Was soll man tun, wenn es sehr eilig ist?", ["Die Eins drücken", "Am Telefon warten", "Sofort in die Praxis kommen"], 1, "No colgar."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Una charla o visita guiada",
+   "intro": "Escucha la charla y elige a, b o c.",
+   "plays": 1,
+   "preview": 60,
+   "blocks": [
+    {
+     "script": [
+      ["f1", "Liebe neue Kolleginnen und Kollegen, guten Morgen und herzlich willkommen im Hotel Alpenrose! Ich heiße Theresa Lang und leite die Personalabteilung. Ich möchte Ihnen kurz erklären, wie Ihre ersten Tage bei uns ablaufen."],
+      ["f1", "Heute lernen Sie vor allem das Haus kennen. Nach dieser Begrüßung bekommen Sie Ihre Arbeitskleidung. Bitte prüfen Sie sofort, ob alles passt, denn umtauschen können Sie nur heute. Waschen müssen Sie die Kleidung nicht selbst, das macht unsere Wäscherei."],
+      ["f1", "Ab morgen arbeitet jeder von Ihnen zwei Wochen lang mit einem erfahrenen Kollegen zusammen. Fragen Sie ihn alles, was Sie wissen möchten! Es ist besser, einmal zu viel zu fragen, als einen Fehler zu machen."],
+      ["f1", "Zum Essen: Die Kantine ist im Untergeschoss. Das Mittagessen ist für Sie kostenlos, nur die Getränke bezahlen Sie selbst. Wer vegetarisch isst, trägt sich bitte bis zehn Uhr in die Liste ein."],
+      ["f1", "Ihren Dienstplan bekommen Sie immer am fünfzehnten für den nächsten Monat. Wenn Sie an einem Tag nicht arbeiten können, tauschen Sie bitte direkt mit einem Kollegen und schicken mir danach eine kurze E-Mail. Sie müssen mich also nicht vorher fragen."],
+      ["f1", "Und noch etwas Schönes zum Schluss: Als Mitarbeiter dürfen Sie das Schwimmbad benutzen, allerdings erst nach zwanzig Uhr, wenn die Gäste beim Abendessen sitzen. So, und jetzt gehen wir gemeinsam in den ersten Stock."]
+     ],
+     "items": [
+      ["Die Arbeitskleidung …", ["muss man selbst waschen.", "kann man nur heute tauschen.", "bekommt man in zwei Wochen."], 1, "„Umtauschen können Sie nur heute.“"],
+      ["In den ersten zwei Wochen …", ["besucht man einen Kurs.", "arbeitet man allein.", "hat man einen Partner."], 2, "Con un compañero experimentado."],
+      ["Beim Mittagessen muss man …", ["die Getränke bezahlen.", "sich immer anmelden.", "vegetarisch essen."], 0, "La comida es gratis."],
+      ["Wenn man an einem Tag nicht arbeiten kann, …", ["ruft man Frau Lang an.", "sucht man selbst eine Lösung.", "fragt man zuerst den Chef."], 1, "Se cambia con un compañero y después se avisa."],
+      ["Das Schwimmbad ist für Mitarbeiter …", ["verboten.", "den ganzen Tag offen.", "nur am Abend offen."], 2, "A partir de las 20."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Una conversación",
+   "intro": "Escucha la conversación. ¿Las frases son correctas o falsas?",
+   "plays": 1,
+   "preview": 60,
+   "blocks": [
+    {
+     "who": {
+      "m1": "Simon",
+      "f1": "Nele"
+     },
+     "script": [
+      ["m1", "Hallo Nele! Na, wie war dein Wochenende bei Paul in Zürich?"],
+      ["f1", "Hallo Simon! Eigentlich schön, aber die Reise war eine Katastrophe."],
+      ["m1", "Was ist denn passiert?"],
+      ["f1", "Ich wollte am Freitag nach der Arbeit fliegen. Am Flughafen habe ich gemerkt, dass mein Ausweis zu Hause lag."],
+      ["m1", "Oh nein! Und dann?"],
+      ["f1", "Mein Mitbewohner hat ihn mir mit dem Taxi gebracht. Er war sogar rechtzeitig da, aber der Flug wurde dann wegen Nebel gestrichen."],
+      ["m1", "So ein Pech! Bist du am Samstag geflogen?"],
+      ["f1", "Nein, ich hatte genug vom Fliegen. Ich habe den Nachtzug genommen. Das war das Beste an der ganzen Reise! Ich habe geschlafen wie ein Baby."],
+      ["m1", "Im Zug? Das könnte ich nie."],
+      ["f1", "Paul hat mich am Bahnhof abgeholt und wir sind direkt frühstücken gegangen. Er arbeitet ja jetzt bei einer Bank und verdient sehr gut, aber glücklich ist er nicht."],
+      ["m1", "Warum denn nicht?"],
+      ["f1", "Er kennt dort kaum jemanden. Im Sommer möchte er zurückkommen, auch wenn er hier weniger verdient."],
+      ["m1", "Das würde mich freuen. Er fehlt uns in der Band."],
+      ["f1", "Das habe ich ihm auch gesagt! Er hat übrigens gefragt, ob du ihm sein Schlagzeug zurückgibst."],
+      ["m1", "Klar, das steht in meinem Keller. Ich benutze es sowieso nicht. Hast du das Geld für das Flugticket zurückbekommen?"],
+      ["f1", "Noch nicht, aber die Fluggesellschaft muss zahlen. Ich habe gestern hingeschrieben."]
+     ],
+     "items": [
+      ["Nele hatte ihren Ausweis vergessen.", "rf", true, "Estaba en casa."],
+      ["Nele hat den Flug verpasst, weil der Ausweis zu spät kam.", "rf", false, "Llegó a tiempo; el vuelo se canceló por niebla."],
+      ["Nele hat im Nachtzug schlecht geschlafen.", "rf", false, "„Wie ein Baby.“"],
+      ["Paul ist mit seinem Leben in Zürich nicht zufrieden.", "rf", true, "Gana bien, pero no es feliz."],
+      ["Paul möchte im Sommer zurückkommen, weil er dann mehr verdient.", "rf", false, "Ganará menos."],
+      ["Pauls Schlagzeug ist bei Simon.", "rf", true, "En su sótano."],
+      ["Nele hat ihr Geld schon bekommen.", "rf", false, "„Noch nicht.“"]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Debate en la radio",
+   "intro": "Escucha el debate. ¿Quién dice qué?",
+   "plays": 2,
+   "preview": 60,
+   "options": [
+    {
+     "k": "a",
+     "title": "Moderator",
+     "short": "a · Moderator"
+    },
+    {
+     "k": "b",
+     "title": "Frau Holt",
+     "short": "b · Frau Holt"
+    },
+    {
+     "k": "c",
+     "title": "Herr Mertens",
+     "short": "c · Herr Mertens"
+    }
+   ],
+   "speakers": true,
+   "blocks": [
+    {
+     "who": {
+      "m2": "Moderator",
+      "f2": "Frau Holt",
+      "m1": "Herr Mertens"
+     },
+     "script": [
+      ["m2", "Herzlich willkommen zu unserer Sendung „Standpunkte“. Wir fragen heute: Ist eine Arbeitswoche mit vier Tagen sinnvoll? Darüber spreche ich mit Sabrina Holt, die eine kleine Softwarefirma leitet, und mit Ulrich Mertens, der ein Altenheim führt. Frau Holt, bei Ihnen wird seit einem Jahr freitags nicht gearbeitet. Wie läuft es?"],
+      ["f2", "Besser als gedacht. Ich hatte Angst, dass wir weniger schaffen. Aber wir haben einfach viele unnötige Besprechungen gestrichen. Das Ergebnis ist dasselbe."],
+      ["m1", "Das freut mich für Sie. Bei uns geht das leider nicht. Alte Menschen brauchen auch am Freitag Hilfe. Ich müsste viel mehr Personal einstellen, und das finde ich nicht."],
+      ["m2", "Vielleicht würden sich ja mehr Leute bewerben, wenn die Arbeitszeiten besser wären?"],
+      ["f2", "Genau diese Erfahrung haben wir gemacht. Früher haben wir monatelang gesucht, heute bekommen wir jede Woche Bewerbungen."],
+      ["m1", "In der Pflege ist das Problem nicht nur die Zeit, sondern der Lohn. Wer weniger arbeitet, darf nicht weniger verdienen, sonst können viele ihre Miete nicht bezahlen."],
+      ["m2", "Meine Frau ist Krankenschwester, ich kenne diese Diskussion von zu Hause gut. Frau Holt, bezahlen Sie denn das volle Gehalt?"],
+      ["f2", "Ja, natürlich. Und die Leute sind seltener krank. Das hat uns am meisten überrascht."],
+      ["m1", "Das glaube ich sofort. Bei uns sind die Krankmeldungen ein großes Problem. Deshalb testen wir jetzt ein anderes Modell: Die Mitarbeiter schreiben ihren Dienstplan selbst."],
+      ["m2", "Interessant! Ich selbst arbeite übrigens schon lange nur an vier Tagen. Es muss also nicht überall dieselbe Lösung geben."],
+      ["m1", "Richtig. Wichtig ist, dass man mit den Leuten spricht, statt über sie zu entscheiden."],
+      ["m2", "Ein schönes Schlusswort. Vielen Dank fürs Kommen!"]
+     ],
+     "items": [
+      ["Wir schaffen in weniger Zeit genauso viel.", "b", "„Das Ergebnis ist dasselbe.“"],
+      ["In meinem Bereich muss immer jemand da sein.", "c", "Los ancianos necesitan ayuda también el viernes."],
+      ["Seit der Umstellung finden wir leichter neue Mitarbeiter.", "b", "Antes buscaba durante meses; ahora hay solicitudes cada semana."],
+      ["Weniger Stunden dürfen nicht weniger Lohn bedeuten.", "c", "Si no, no pueden pagar el alquiler."],
+      ["In meiner Familie wird auch über dieses Thema gesprochen.", "a", "Su mujer es enfermera."],
+      ["Die Mitarbeiter sind jetzt gesünder.", "b", "Faltan menos por enfermedad."],
+      ["Bei uns planen die Mitarbeiter ihre Arbeitszeit selbst.", "c", "Hacen ellos el cuadrante."],
+      ["Ich habe selbst eine kürzere Arbeitswoche.", "a", "El moderador trabaja solo cuatro días."]
+     ]
+    }
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "es": "Correo a una amiga",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie waren am Wochenende auf einem Konzert. Eine Freundin von Ihnen konnte nicht mitkommen, weil sie krank war.",
+   "words": [80, 80],
+   "min": 20,
+   "model": "Liebe Elisa,\n\nwie geht es dir? Hoffentlich bist du bald wieder gesund! Ich möchte dir vom Konzert erzählen. Es fand im Park statt und es waren mehr als tausend Leute da. Obwohl es am Anfang geregnet hat, war die Stimmung super.\n\nAm besten hat mir das letzte Lied gefallen, weil alle zusammen gesungen haben. Das war ein tolles Gefühl.\n\nWenn du wieder fit bist, sollten wir uns treffen. Hast du nächsten Freitag Zeit? Ich könnte für uns kochen und dir meine Fotos zeigen.\n\nGute Besserung und liebe Grüße\nNuria",
+   "points": ["Beschreiben Sie: Wie war das Konzert?", "Begründen Sie: Was hat Ihnen am besten gefallen und warum?", "Machen Sie einen Vorschlag für ein Treffen."]
+  },
+  {
+   "es": "Opinión en un foro",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie haben im Radio eine Sendung zum Thema „Einkaufen im Internet“ gehört. Im Online-Gästebuch der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung.",
+   "words": [80, 80],
+   "min": 25,
+   "model": "Ich finde den Beitrag von Holger interessant, aber ich bin nicht ganz seiner Meinung. Natürlich ist es praktisch, online zu bestellen, besonders wenn man wenig Zeit hat oder auf dem Land wohnt.\n\nTrotzdem kaufe ich lieber im Geschäft. Erstens kann ich die Kleidung dort anprobieren, zweitens bekomme ich Beratung. Letztes Jahr habe ich online Schuhe gekauft und musste sie dreimal zurückschicken. Das ist auch schlecht für die Umwelt.\n\nWenn alle nur noch im Internet kaufen, gibt es bald keine Läden mehr in der Stadt. Das fände ich sehr schade.",
+   "post": "Holger, 02.10., 18.40 Uhr\nIch verstehe nicht, warum Leute noch in Geschäfte gehen. Im Internet ist alles billiger, man muss nicht in der Schlange stehen und bekommt alles nach Hause geliefert. Ich kaufe nur noch online!"
+  },
+  {
+   "es": "Correo formal corto",
+   "type": "write",
+   "intro": "",
+   "prompt": "Ihr Vermieter, Herr Albers, möchte am Montag um 10 Uhr die Heizung in Ihrer Wohnung kontrollieren. Sie sind dann nicht zu Hause. Schreiben Sie an Herrn Albers. Entschuldigen Sie sich höflich und machen Sie einen Vorschlag für einen anderen Termin.",
+   "words": [40, 40],
+   "min": 15,
+   "model": "Sehr geehrter Herr Albers,\n\nvielen Dank für Ihre Nachricht. Leider bin ich am Montag um 10 Uhr nicht zu Hause, weil ich arbeiten muss. Wäre es möglich, dass Sie am Dienstag nach 16 Uhr kommen? Ich bitte um Entschuldigung und freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nRaúl Ortega"
+  }
+ ],
+ "sprechen": [
+  {
+   "es": "Planear algo juntos",
+   "intro": "Planeas algo con tu compañero: propones, reaccionas y llegáis a un acuerdo.",
+   "steps": [
+    {
+     "do": "Queréis organizar una fiesta de despedida para vuestra profesora. Haz la primera propuesta.",
+     "sec": 40,
+     "model": "Der Kurs ist ja bald zu Ende. Wie wäre es, wenn wir für Frau Sommer eine kleine Abschiedsparty machen? Ich würde vorschlagen, am letzten Kurstag nach dem Unterricht. Was hältst du davon?",
+     "show": "Abschiedsparty für die Deutschlehrerin\n\n– Wann und wo?\n– Essen und Getränke?\n– Geschenk?\n– Wer macht was?\n– …"
+    },
+    {
+     "do": "Reacciona y habla del lugar.",
+     "sec": 40,
+     "model": "Das stimmt, im Kursraum ist es sehr eng. Der Park ist eine schöne Idee, aber was machen wir, wenn es regnet? Vielleicht können wir die Schule fragen, ob wir den großen Saal benutzen dürfen.",
+     "hear": "Gute Idee! Aber der Kursraum ist ziemlich klein für zwanzig Leute. Sollen wir vielleicht in den Park gehen?"
+    },
+    {
+     "do": "Decidid comida y regalo.",
+     "sec": 40,
+     "model": "Ja, dann gibt es Spezialitäten aus vielen Ländern. Wir sollten eine Liste machen, damit nicht alle Kuchen mitbringen. Als Geschenk könnten wir ein Fotobuch vom Kurs machen, das ist persönlicher als Blumen.",
+     "hear": "Den Saal, ja, das ist sicherer. Und das Essen? Jeder könnte etwas aus seiner Heimat mitbringen. Hast du auch eine Idee für ein Geschenk?"
+    },
+    {
+     "do": "Repartid las tareas y cierra.",
+     "sec": 40,
+     "model": "Ich kümmere mich um die Fotos und du schreibst die Liste, einverstanden? Mit der Schule spreche ich morgen. Also: letzter Kurstag, großer Saal, jeder bringt etwas mit. Das wird bestimmt schön!",
+     "hear": "Ein Fotobuch, wunderbar! Dann müssen wir nur noch klären, wer was macht."
+    }
+   ]
+  },
+  {
+   "es": "Presentar un tema",
+   "intro": "Presentas un tema con cinco diapositivas, unos tres minutos.",
+   "steps": [
+    {
+     "do": "Presenta el tema con las cinco diapositivas. Habla unos tres minutos.",
+     "sec": 190,
+     "model": "Guten Tag zusammen. In meiner Präsentation geht es um das Thema: Sollte man auf Fleisch verzichten? Ich erzähle zuerst von mir, danach von meinem Heimatland und am Schluss nenne ich Vor- und Nachteile.\n\nBei uns zu Hause gab es früher fast jeden Tag Fleisch. Vor zwei Jahren ist meine Schwester Vegetarierin geworden. Seitdem kochen wir oft mit Gemüse und Linsen, und ich esse nur noch am Wochenende Fleisch.\n\nIn Spanien gehört Schinken zur Kultur. Trotzdem gibt es immer mehr vegetarische Restaurants, vor allem in den großen Städten.\n\nEin Vorteil ist, dass weniger Fleisch besser für die Umwelt und die Gesundheit ist. Außerdem spart man Geld. Ein Nachteil ist, dass man sich gut informieren muss, damit nichts fehlt. Ich meine, dass man nicht ganz verzichten muss, aber weniger wäre besser.\n\nDas war meine Präsentation. Ich danke Ihnen für Ihre Aufmerksamkeit und beantworte gern Ihre Fragen.",
+     "show": "„Heute mal ohne Fleisch?“\nSollte man auf Fleisch verzichten?\n\n1. Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.\n2. Berichten Sie von Ihrer Situation oder einem Erlebnis zum Thema.\n3. Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.\n4. Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung. Geben Sie auch Beispiele.\n5. Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörern."
+    }
+   ]
+  },
+  {
+   "es": "Comentar y preguntar",
+   "intro": "Respondes a preguntas sobre tu presentación y luego comentas la de tu compañero.",
+   "steps": [
+    {
+     "do": "Tu compañero comenta tu presentación y pregunta. Responde.",
+     "sec": 40,
+     "model": "Vielen Dank. Ja, am Anfang war es schwierig, vor allem auf Festen. Meine Oma hat zum Beispiel nicht verstanden, warum meine Schwester keinen Schinken isst. Inzwischen kocht sie aber extra etwas für sie.",
+     "hear": "Deine Präsentation hat mir gut gefallen, besonders das Beispiel mit deiner Schwester. War das am Anfang schwierig für eure Familie?"
+    },
+    {
+     "do": "El examinador pregunta. Responde.",
+     "sec": 40,
+     "model": "Ich finde, dass man niemanden zwingen sollte. Aber ein Tag pro Woche ohne Fleisch ist eine gute Idee, denn so lernen die Schüler neue Gerichte kennen.",
+     "hear": "Eine Frage von mir: Sollte es in Schulkantinen nur noch vegetarisches Essen geben? Was meinen Sie?"
+    },
+    {
+     "do": "Tu compañero acaba de presentar «¿Aprender idiomas con apps o en un curso?». Di qué te ha parecido y haz una pregunta.",
+     "sec": 50,
+     "model": "Danke für den interessanten Vortrag. Ich bin auch der Meinung, dass man im Kurs mehr spricht. Bei der App fehlt mir der Kontakt zu anderen Menschen. Mich würde noch interessieren: Wie oft in der Woche lernst du mit der App?",
+     "hear": "Das war mein Vortrag. Mein Fazit: Apps sind gut für den Wortschatz, aber sprechen lernt man nur im Kurs mit anderen Menschen. Vielen Dank für eure Aufmerksamkeit!"
+    }
+   ]
+  }
+ ]
+}
