@@ -1,0 +1,474 @@
+{
+ "level": "b1",
+ "n": 1,
+ "title": "Modelltest 1",
+ "lesen": [
+  {
+   "es": "Blog o correo personal",
+   "intro": "Lee el texto. ¿Las frases son correctas o falsas?",
+   "blocks": [
+    {
+     "text": "Hallo zusammen,\n\nheute melde ich mich endlich mal wieder in meinem Blog. Vor vier Wochen habe ich etwas gemacht, was mir niemand zugetraut hat: Ich habe mein Handy ausgeschaltet und in den Schrank gelegt. Einen ganzen Monat lang!\n\nDie Idee kam mir im Zug. Mir gegenüber saß ein kleines Mädchen, das seiner Mutter dreimal dieselbe Frage stellte. Die Mutter schaute nur auf ihr Display. Ich fand das schrecklich – bis mir auffiel, dass ich selbst gerade Nachrichten las und die Landschaft gar nicht gesehen hatte.\n\nDie ersten Tage waren hart. Ständig griff ich in meine Tasche. Und weil ich keine Uhr besitze, kam ich zweimal zu spät zur Arbeit. Meine Chefin fand das Experiment zum Glück lustig. Meine Freunde dagegen waren zuerst ziemlich sauer, weil sie mich nur noch über das Festnetz erreichen konnten. Eine Freundin hat mir dann eine Postkarte geschickt, und daraus ist eine richtige Brieffreundschaft geworden, obwohl sie nur drei Straßen weiter wohnt!\n\nWas hat sich verändert? Ich schlafe besser und habe vier Romane gelesen, das schaffe ich sonst nicht einmal in einem Jahr. Nur beim Reisen fehlte mir das Handy wirklich. In Dresden habe ich mich so verlaufen, dass ich ein Taxi nehmen musste.\n\nSeit gestern ist das Handy wieder an. 312 Nachrichten warteten auf mich, und wisst ihr was? Keine einzige war wirklich wichtig. Ich werde es also nicht wegwerfen, aber abends bleibt es ab jetzt aus.\n\nHabt ihr so etwas auch schon versucht? Schreibt mir!\n\nEure Hanna",
+     "style": "mail",
+     "items": [
+      ["Hannas Bekannte haben geglaubt, dass sie es schafft.", "rf", false, "„… was mir niemand zugetraut hat“: nadie la creía capaz."],
+      ["Hanna hat im Zug ihr eigenes Verhalten bemerkt.", "rf", true, "Ella también miraba el móvil."],
+      ["Wegen des Experiments hatte Hanna Ärger mit ihrer Chefin.", "rf", false, "A la jefa le hizo gracia."],
+      ["Hanna schreibt sich jetzt Briefe mit einer Freundin, die in der Nähe wohnt.", "rf", true, "Vive a tres calles."],
+      ["In diesem Monat hat Hanna mehr gelesen als sonst.", "rf", true, "Cuatro novelas, más que en un año normal."],
+      ["Hanna möchte in Zukunft ganz ohne Handy leben.", "rf", false, "Solo lo apagará por la noche."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Dos artículos de prensa",
+   "intro": "Lee los dos textos y elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Schule beginnt später",
+     "text": "Am Linden-Gymnasium in Altenfeld können die älteren Schülerinnen und Schüler selbst entscheiden, wann sie morgens kommen: um acht oder erst um neun Uhr. Wer später anfängt, holt die Stunde am Nachmittag oder in Freistunden nach.\n\nEine Universität hat das Projekt begleitet. Die Jugendlichen mussten über mehrere Wochen ein Schlaftagebuch führen. Das Ergebnis: An Tagen mit späterem Beginn schliefen sie im Durchschnitt eine Stunde länger und konnten sich nach eigener Aussage besser konzentrieren. Ob auch die Noten besser wurden, ließ sich nicht klar nachweisen.\n\nNicht alle sind begeistert. Einige Eltern, die früh zur Arbeit müssen, würden lieber gemeinsam mit den Kindern frühstücken. Auch die Busse fahren um halb neun seltener. Trotzdem will die Schule bei dem Modell bleiben, denn mehr als drei Viertel der Schüler haben sich dafür ausgesprochen.",
+     "style": "article",
+     "items": [
+      ["In diesem Text geht es um …", ["bessere Noten durch mehr Unterricht.", "flexible Anfangszeiten an einer Schule.", "Probleme mit Schulbussen."], 1, "El tema general es la hora de entrada."],
+      ["Die Untersuchung hat gezeigt, dass die Jugendlichen …", ["länger schliefen.", "bessere Noten bekamen.", "am Nachmittag müde waren."], 0, "Las notas no se pudieron demostrar."],
+      ["Manche Eltern kritisieren, dass …", ["die Kinder zu wenig lernen.", "der Unterricht zu lange dauert.", "sie morgens weniger Zeit mit den Kindern haben."], 2, "Querrían desayunar juntos."]
+     ]
+    },
+    {
+     "title": "Der Bus, der kommt, wenn man ihn ruft",
+     "text": "Im Landkreis Eschental gab es jahrelang nur zwei Busse am Tag. Wer kein Auto hatte, blieb zu Hause. Seit dem Frühjahr ist das anders: Per App oder Telefon kann man einen Kleinbus bestellen, der innerhalb von dreißig Minuten kommt. Einen festen Fahrplan gibt es nicht. Ein Computer berechnet, welche Fahrgäste zusammenfahren können.\n\nBesonders ältere Menschen nutzen das Angebot. „Ich kann wieder allein zum Arzt und muss nicht immer meinen Sohn bitten“, erzählt die 79-jährige Gerda Pohl. Eine Fahrt kostet 2,50 Euro, egal wie weit.\n\nFür den Landkreis ist das teuer. Das Geld kommt zum größten Teil vom Land, allerdings nur für drei Jahre. Was danach passiert, ist offen. Landrat Meinhardt hofft, dass bis dahin mehr Berufstätige umsteigen: „Wenn die Busse auch morgens voll sind, rechnet sich das Projekt.“",
+     "style": "article",
+     "items": [
+      ["Das Besondere an dem Bus ist, dass er …", ["zweimal am Tag fährt.", "ohne Fahrer fährt.", "nur auf Bestellung kommt."], 2, "Se pide por app o por teléfono."],
+      ["Gerda Pohl freut sich, weil sie …", ["selbstständiger ist.", "weniger bezahlt als früher.", "öfter ihren Sohn sieht."], 0, "Ya no depende de su hijo."],
+      ["Die Zukunft des Projekts ist unsicher, weil …", ["es zu wenige Busse gibt.", "die Finanzierung zeitlich begrenzt ist.", "ältere Menschen es nicht nutzen."], 1, "El dinero solo está asegurado tres años."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Anuncios y situaciones",
+   "intro": "Lee las situaciones y los anuncios. ¿Qué anuncio le va a cada persona? Cada anuncio se usa una vez como mucho. Para una situación no hay anuncio: marca 0.",
+   "none": "0",
+   "options": [
+    {
+     "k": "a",
+     "title": "Sprachcafé International",
+     "text": "Jeden Donnerstag ab 18 Uhr: Deutsch sprechen bei Kaffee und Kuchen. Ohne Anmeldung, kostenlos. Für alle ab Niveau A2."
+    },
+    {
+     "k": "b",
+     "title": "Intensivkurs Deutsch B2",
+     "text": "Montag bis Freitag, 9–13 Uhr. Kleine Gruppen, erfahrene Lehrkräfte. 480 Euro pro Monat."
+    },
+    {
+     "k": "c",
+     "title": "Deutsch für Pflegekräfte",
+     "text": "Fachsprache für Krankenhaus und Altenheim. Abendkurs, dienstags und donnerstags. Ihr Arbeitgeber kann die Kosten übernehmen."
+    },
+    {
+     "k": "d",
+     "title": "Nachhilfe Mathe und Physik",
+     "text": "Student hilft Schülern der Klassen 7–10. Bei Ihnen zu Hause oder online. 18 Euro pro Stunde.",
+     "ex": true
+    },
+    {
+     "k": "e",
+     "title": "Schreibwerkstatt",
+     "text": "Sie schreiben gern Geschichten? Einmal im Monat treffen wir uns in der Bibliothek und lesen uns unsere Texte vor."
+    },
+    {
+     "k": "f",
+     "title": "Fit für die Bewerbung",
+     "text": "Wir korrigieren Ihren Lebenslauf und üben mit Ihnen das Vorstellungsgespräch. Zwei Termine, 60 Euro."
+    },
+    {
+     "k": "g",
+     "title": "Übersetzungsbüro Lingua",
+     "text": "Offizielle Übersetzungen von Zeugnissen und Urkunden aus zwanzig Sprachen. In drei Werktagen fertig."
+    },
+    {
+     "k": "h",
+     "title": "Computerkurs 60 plus",
+     "text": "E-Mails, Fotos, Online-Banking: Wir erklären alles langsam und in Ruhe. Mittwochvormittag im Seniorenzentrum."
+    },
+    {
+     "k": "i",
+     "title": "Ferienkurs Englisch",
+     "text": "Zwei Wochen in den Sommerferien: Englisch lernen mit Spielen, Theater und Sport. Für Kinder von 8 bis 12."
+    },
+    {
+     "k": "j",
+     "title": "Tandempartner gesucht",
+     "text": "Ich (Physikstudentin, 23) möchte Spanisch lernen und biete Hilfe bei Deutsch. Treffen nach Absprache."
+    }
+   ],
+   "blocks": [
+    {
+     "items": [
+      ["Ahmed arbeitet tagsüber als Krankenpfleger und möchte sein Deutsch für den Beruf verbessern.", "c", "Curso de tarde y específico de sanidad."],
+      ["Lucía kommt aus Mexiko. Sie möchte Deutsch üben und könnte dafür ihre Muttersprache anbieten.", "j", "Intercambio alemán-español."],
+      ["Iwan hat sein Diplom in der Ukraine gemacht und braucht es jetzt offiziell auf Deutsch.", "g", "Traducción oficial de títulos."],
+      ["Herr Franke, 71, möchte lernen, wie man über das Internet Geld überweist.", "h", "Online-Banking para mayores."],
+      ["Frau Lindner sucht für ihre 15-jährige Tochter einen Englischkurs in den Ferien.", "x", "El curso de verano es solo de 8 a 12 años."],
+      ["Mai hat nächste Woche ein Gespräch bei einer Firma und ist sehr nervös.", "f", "Preparan la entrevista."],
+      ["Pavel spricht schon recht gut Deutsch, möchte aber ohne Kurs und ohne Kosten neue Leute treffen und sprechen.", "a", "Café de idiomas gratuito."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Opiniones a favor o en contra",
+   "intro": "En una revista se debate: «¿Debería prohibirse el coche en el centro de las ciudades?». Lee los comentarios. ¿Está la persona a favor de la prohibición?",
+   "blocks": [
+    {
+     "title": "Tobias, 34",
+     "text": "Ich wohne direkt am Marktplatz. Seit dort im letzten Sommer probeweise keine Autos fahren durften, konnte ich endlich mit offenem Fenster schlafen. Schade, dass es nur ein Versuch war. Das sollte für immer so sein.",
+     "style": "mail",
+     "items": [
+      ["Tobias, 34: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", true, "Quiere que sea permanente."]
+     ]
+    },
+    {
+     "title": "Renate, 61",
+     "text": "Saubere Luft wünschen wir uns alle. Aber wer denkt an Leute wie mich, die schlecht laufen können? Solange nicht alle paar Minuten ein Bus kommt, ist so eine Regel unfair.",
+     "style": "mail",
+     "items": [
+      ["Renate, 61: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", false, "Le parece injusto mientras no haya buses."]
+     ]
+    },
+    {
+     "title": "Kemal, 45",
+     "text": "Als Besitzer eines Schuhgeschäfts war ich zuerst skeptisch. Dann habe ich in Gent gesehen, wie voll die Läden dort sind, seit die Autos draußen bleiben. Von mir aus kann es morgen losgehen.",
+     "style": "mail",
+     "items": [
+      ["Kemal, 45: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", true, "Era escéptico, pero cambió de opinión."]
+     ]
+    },
+    {
+     "title": "Svenja, 27",
+     "text": "Immer diese Verbote! Man sollte lieber das Parken teurer und die Bahn billiger machen. Dann lassen die Leute ihr Auto freiwillig stehen.",
+     "style": "mail",
+     "items": [
+      ["Svenja, 27: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", false, "Prefiere incentivos a la prohibición."]
+     ]
+    },
+    {
+     "title": "Joachim, 52",
+     "text": "Ich fahre selbst gern Auto, das gebe ich zu. Aber muss ich damit bis vor die Kirche? In den engen Straßen ist es für Kinder gefährlich. Fünf Minuten zu Fuß schaden niemandem, deshalb bin ich dabei.",
+     "style": "mail",
+     "items": [
+      ["Joachim, 52: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", true, "„Deshalb bin ich dabei“: lo apoya."]
+     ]
+    },
+    {
+     "title": "Mirjam, 38",
+     "text": "Meine Eltern wohnen in einem Dorf ohne Bahnhof. Wenn sie in die Stadt wollen, brauchen sie den Wagen. Sollen sie dann einfach nicht mehr kommen? So löst man keine Probleme.",
+     "style": "mail",
+     "items": [
+      ["Mirjam, 38: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", false, "Sus padres dependen del coche."]
+     ]
+    },
+    {
+     "title": "Lorenz, 19",
+     "text": "Viele sagen, dass ohne Autos die Innenstadt stirbt. Das Gegenteil ist richtig: Wo es Platz für Cafés und Bäume gibt, bleiben die Menschen länger. Worauf warten wir noch?",
+     "style": "mail",
+     "items": [
+      ["Lorenz, 19: Ist die Person für ein Autoverbot in der Innenstadt?", "jn", true, "Rebate el argumento en contra."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Normas y reglamentos",
+   "intro": "Lee las tareas y el texto. Elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Hausordnung der Stadtbibliothek",
+     "text": "Anmeldung: Für den Bibliotheksausweis benötigen Sie einen gültigen Personalausweis oder Reisepass. Kinder unter 14 Jahren brauchen zusätzlich die Unterschrift eines Elternteils. Der Ausweis gilt ein Jahr und kostet 15 Euro. Schüler, Studierende und Arbeitslose zahlen nichts.\n\nAusleihe: Bücher können vier Wochen, Filme und Zeitschriften eine Woche ausgeliehen werden. Sie dürfen die Leihfrist zweimal verlängern, auch online, jedoch nicht, wenn jemand anderes das Medium bestellt hat. Bei verspäteter Rückgabe berechnen wir 50 Cent pro Tag und Medium.\n\nVerhalten: Im Lesesaal sind Gespräche nicht gestattet, auch nicht am Telefon. Essen ist nur im Café im Erdgeschoss erlaubt. Wasser in verschließbaren Flaschen dürfen Sie überall trinken. Taschen und Mäntel müssen in die Schließfächer; Laptops dürfen Sie mitnehmen.\n\nVerlust: Wenn Sie Ihren Ausweis verlieren, informieren Sie uns bitte sofort. Bis zu Ihrer Meldung sind Sie für alles verantwortlich, was mit dem Ausweis ausgeliehen wird. Ein neuer Ausweis kostet 5 Euro. Für beschädigte oder verlorene Bücher müssen Sie den aktuellen Neupreis bezahlen.",
+     "style": "article",
+     "items": [
+      ["Wer bekommt den Ausweis kostenlos?", ["Alle Kinder unter 14", "Personen ohne Arbeit", "Eltern von Schülern"], 1, "Escolares, universitarios y parados no pagan."],
+      ["Man darf ein Buch nicht verlängern, wenn …", ["man es schon einmal verlängert hat.", "man es online versucht.", "eine andere Person darauf wartet."], 2, "Se puede prolongar dos veces, salvo reserva."],
+      ["Im Lesesaal darf man …", ["Wasser aus einer Flasche trinken.", "leise telefonieren.", "seinen Mantel anbehalten."], 0, "Agua en botella con tapón, en cualquier sitio."],
+      ["Wenn man den Ausweis verliert, …", ["bekommt man kostenlos einen neuen.", "muss man es gleich melden.", "darf man ein Jahr nichts ausleihen."], 1, "Hasta que avises, respondes tú."]
+     ]
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "es": "Cinco textos cortos",
+   "intro": "Escucha cinco textos cortos. Hay dos preguntas para cada uno.",
+   "plays": 2,
+   "preview": 10,
+   "blocks": [
+    {
+     "script": [
+      ["f1", "Guten Tag, Frau Petrov, hier ist die Hausverwaltung Schön. Am Mittwoch wird im ganzen Haus die Heizung kontrolliert. Der Techniker kommt zwischen acht und zwölf Uhr und muss auch in Ihre Wohnung. Wenn Sie nicht da sind, geben Sie bitte Ihren Schlüssel bei Herrn Adam im Erdgeschoss ab. Vielen Dank."]
+     ],
+     "items": [
+      ["Die Heizung von Frau Petrov ist kaputt.", "rf", false, "Es una revisión de todo el edificio."],
+      ["Was soll Frau Petrov tun, wenn sie arbeitet?", ["Einen neuen Termin machen", "Den Schlüssel abgeben", "Den Techniker anrufen"], 1, "Dejar la llave a Herr Adam."]
+     ]
+    },
+    {
+     "script": [
+      ["m2", "Und hier noch eine Meldung für alle, die heute Abend ins Stadion wollen. Das Spiel beginnt wegen des starken Regens nicht um neunzehn, sondern erst um zwanzig Uhr. Die Tore öffnen aber wie geplant um halb sechs. Parkplätze gibt es kaum noch, nehmen Sie also besser die Bahn. Mit der Eintrittskarte fahren Sie kostenlos."]
+     ],
+     "items": [
+      ["Das Spiel fällt wegen des Wetters aus.", "rf", false, "Solo empieza una hora más tarde."],
+      ["Den Hörern wird empfohlen, …", ["früher zu kommen.", "mit dem Auto zu fahren.", "die Bahn zu nehmen."], 2, "Apenas queda aparcamiento."]
+     ]
+    },
+    {
+     "script": [
+      ["f2", "Hi Lukas, hier ist Svea. Du, ich habe ein Problem mit Samstag. Meine Schwester bekommt ihr Baby früher als gedacht, und ich fahre heute noch zu ihr. Beim Umzug kann ich dir also nicht helfen, es tut mir wirklich leid! Aber mein Transporter steht vor der Tür, den kannst du trotzdem haben. Der Schlüssel liegt bei meinem Nachbarn."]
+     ],
+     "items": [
+      ["Svea muss am Samstag arbeiten.", "rf", false, "Se va con su hermana, que va a tener un bebé."],
+      ["Was bietet Svea an?", ["Ihr Auto zu leihen", "Einen Tag später zu helfen", "Ihren Nachbarn zu schicken"], 0, "Le deja la furgoneta."]
+     ]
+    },
+    {
+     "script": [
+      ["m1", "Verehrte Fahrgäste, wir erreichen in wenigen Minuten Hannover Hauptbahnhof. Aufgrund einer technischen Störung endet dieser Zug heute dort. Reisende nach Berlin haben Anschluss um sechzehn Uhr zwölf von Gleis neun. Ihre Platzreservierung ist in diesem Zug leider nicht gültig. An der Information erhalten Sie ein kostenloses Getränk."]
+     ],
+     "items": [
+      ["Der Zug fährt heute nicht weiter als bis Hannover.", "rf", true, "„Endet dieser Zug heute dort.“"],
+      ["Reisende nach Berlin müssen …", ["eine neue Fahrkarte kaufen.", "umsteigen.", "an der Information reservieren."], 1, "Enlace a las 16.12 en la vía 9."]
+     ]
+    },
+    {
+     "script": [
+      ["f1", "Radio Regenbogen, der Kulturtipp: Im Stadtmuseum sehen Sie ab morgen Fotos aus dem Alltag der sechziger Jahre. Das Besondere daran: Alle Bilder stammen von Bürgern unserer Stadt, die ihre alten Alben geöffnet haben. Wer selbst noch Fotos hat, kann sie bis Ende des Monats abgeben. Die schönsten werden dann später in einem Buch veröffentlicht."]
+     ],
+     "items": [
+      ["Die Fotos wurden von berühmten Fotografen gemacht.", "rf", false, "Son de vecinos de la ciudad."],
+      ["Die Hörer können …", ["ein Buch gewinnen.", "eigene Fotos bringen.", "an einem Fotokurs teilnehmen."], 1, "Hasta fin de mes se pueden entregar."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Una charla o visita guiada",
+   "intro": "Escucha la charla y elige a, b o c.",
+   "plays": 1,
+   "preview": 60,
+   "blocks": [
+    {
+     "script": [
+      ["m1", "Meine Damen und Herren, herzlich willkommen in der Schokoladenfabrik Behrens. Mein Name ist Ole Martens, und ich führe Sie heute durch unser Haus. Bevor wir beginnen, ein paar Informationen."],
+      ["m1", "Die Fabrik wurde achtzehnhundertvierundneunzig von Clara Behrens gegründet. Sie war eigentlich Lehrerin, durfte aber nach ihrer Heirat nicht mehr unterrichten, so war das damals. Also begann sie, in ihrer Küche Schokolade herzustellen und auf dem Markt zu verkaufen. Zehn Jahre später hatte sie schon vierzig Mitarbeiterinnen."],
+      ["m1", "Wir gehen gleich zuerst in den alten Teil. Dort stehen noch die ersten Maschinen. Sie funktionieren sogar noch, werden aber nur einmal im Jahr angestellt, nämlich am Tag der offenen Tür im Oktober. Bitte fassen Sie dort nichts an."],
+      ["m1", "Danach sehen wir durch eine Glasscheibe in die moderne Produktion. Hinein dürfen wir leider nicht, aus hygienischen Gründen. Fotografieren ist aber überall erlaubt, da haben wir keine Geheimnisse."],
+      ["m1", "Zum Schluss kommt der Teil, auf den sich die Kinder am meisten freuen: In unserer Werkstatt stellt jeder seine eigene Tafel Schokolade her. Die ist im Eintrittspreis enthalten, Sie dürfen sie natürlich mitnehmen."],
+      ["m1", "Noch ein Hinweis: Unser Laden schließt heute ausnahmsweise schon um siebzehn Uhr. Wenn Sie etwas kaufen möchten, machen Sie das am besten direkt nach der Führung. So, dann folgen Sie mir bitte!"]
+     ],
+     "items": [
+      ["Clara Behrens gründete die Firma, weil sie …", ["nicht mehr als Lehrerin arbeiten durfte.", "eine Fabrik geerbt hatte.", "keine Lust auf den Haushalt hatte."], 0, "Tras casarse no podía dar clase."],
+      ["Die alten Maschinen …", ["sind kaputt.", "laufen nur an einem Tag im Jahr.", "werden täglich benutzt."], 1, "El día de puertas abiertas, en octubre."],
+      ["In der modernen Produktion darf man …", ["nicht fotografieren.", "Schokolade probieren.", "nur durch ein Fenster zusehen."], 2, "Fotos sí; entrar no, por higiene."],
+      ["Die selbst gemachte Schokolade …", ["kostet extra.", "ist nur für Kinder.", "ist im Preis inbegriffen."], 2, "„Im Eintrittspreis enthalten.“"],
+      ["Der Laden …", ["schließt heute früher als sonst.", "ist heute geschlossen.", "öffnet erst nach der Führung."], 0, "ausnahmsweise: excepcionalmente."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Una conversación",
+   "intro": "Escucha la conversación. ¿Las frases son correctas o falsas?",
+   "plays": 1,
+   "preview": 60,
+   "blocks": [
+    {
+     "who": {
+      "f2": "Birgit",
+      "m2": "Matthias"
+     },
+     "script": [
+      ["f2", "Hallo Matthias! Dich habe ich ja ewig nicht gesehen. Wartest du auch auf den Bus?"],
+      ["m2", "Hallo Birgit! Ja, mein Auto habe ich verkauft. Seit ich in Rente bin, brauche ich es nicht mehr."],
+      ["f2", "Du bist schon in Rente? Das wusste ich gar nicht. Wird dir nicht langweilig?"],
+      ["m2", "Am Anfang dachte ich das auch. Aber jetzt habe ich weniger Zeit als vorher! Zweimal in der Woche repariere ich im Fahrradkeller alte Räder für Leute, die wenig Geld haben."],
+      ["f2", "Das ist ja toll. Machst du das allein?"],
+      ["m2", "Nein, wir sind zu fünft. Ein junger Mann aus Eritrea hat uns alles beigebracht. Er ist gelernter Mechaniker. Und ich helfe ihm dafür mit Briefen vom Amt."],
+      ["f2", "Meine Tochter sucht gerade ein Kinderfahrrad für den Kleinen. Verkauft ihr auch welche?"],
+      ["m2", "Verkaufen nicht, aber gegen eine Spende kann sie sich eins aussuchen. Sie soll am besten am Freitag kommen, da ist am wenigsten los."],
+      ["f2", "Das sage ich ihr. Und wie geht es deiner Frau?"],
+      ["m2", "Gut, sie arbeitet noch zwei Jahre. Deshalb koche jetzt ich jeden Abend. Stell dir vor, ich, der früher nicht einmal Eier kochen konnte!"],
+      ["f2", "Ha! Und schmeckt es ihr?"],
+      ["m2", "Sie sagt Ja. Aber am Wochenende gehen wir trotzdem lieber ins Restaurant."],
+      ["f2", "Oh, da kommt mein Bus. Besuch uns doch mal!"],
+      ["m2", "Gern. Ich nehme den nächsten. Grüß deine Familie!"]
+     ],
+     "items": [
+      ["Matthias hat kein Auto mehr.", "rf", true, "Lo ha vendido."],
+      ["Matthias langweilt sich als Rentner.", "rf", false, "Tiene menos tiempo que antes."],
+      ["Der Mechaniker aus Eritrea lernt von Matthias, wie man Räder repariert.", "rf", false, "Es al revés: el mecánico les enseñó."],
+      ["Birgits Tochter braucht ein Fahrrad für ihr Kind.", "rf", true, "„Ein Kinderfahrrad für den Kleinen.“"],
+      ["Am Freitag kommen besonders viele Leute in den Fahrradkeller.", "rf", false, "„Da ist am wenigsten los.“"],
+      ["Matthias konnte früher nicht kochen.", "rf", true, "Ni siquiera huevos."],
+      ["Birgit und Matthias fahren mit demselben Bus.", "rf", false, "Él coge el siguiente."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Debate en la radio",
+   "intro": "Escucha el debate. ¿Quién dice qué?",
+   "plays": 2,
+   "preview": 60,
+   "options": [
+    {
+     "k": "a",
+     "title": "Moderatorin",
+     "short": "a · Moderatorin"
+    },
+    {
+     "k": "b",
+     "title": "Frau Köster",
+     "short": "b · Frau Köster"
+    },
+    {
+     "k": "c",
+     "title": "Herr Baumann",
+     "short": "c · Herr Baumann"
+    }
+   ],
+   "speakers": true,
+   "blocks": [
+    {
+     "who": {
+      "f1": "Moderatorin",
+      "f2": "Frau Köster",
+      "m1": "Herr Baumann"
+     },
+     "script": [
+      ["f1", "Guten Abend, meine Damen und Herren. Unser Thema heute: Soll man auf dem Land leben oder in der Stadt? Bei mir sind die Grafikerin Jana Köster, die vor zwei Jahren in ein Dorf gezogen ist, und der Lehrer Emil Baumann, der nach fünf Jahren auf dem Land wieder in der Stadt wohnt. Frau Köster, warum sind Sie weggegangen?"],
+      ["f2", "Wegen der Miete. Für unsere kleine Stadtwohnung haben wir mehr bezahlt als jetzt für ein ganzes Haus. Und die Kinder können draußen spielen, ohne dass ich ständig Angst haben muss."],
+      ["m1", "Das verstehe ich gut. So haben wir auch gedacht. Aber als unsere Kinder älter wurden, saßen wir nur noch im Auto. Musikschule, Sport, Freunde: Ich war ein Taxifahrer!"],
+      ["f1", "Ich bin selbst auf dem Dorf aufgewachsen und musste als Jugendliche immer den letzten Bus um sieben nehmen. Frau Köster, macht Ihnen das keine Sorgen?"],
+      ["f2", "Doch, ein bisschen. Zurzeit arbeite ich aber fast nur von zu Hause, das Internet ist zum Glück schnell. Ohne das hätten wir nicht umziehen können."],
+      ["m1", "Bei uns war das Netz sehr schlecht. Aber wissen Sie, was mir am meisten gefehlt hat? Nicht das Theater oder das Kino, sondern dass man auch mal niemanden kennt. Im Dorf wusste jeder, wann ich nach Hause komme."],
+      ["f2", "Genau das finde ich schön! Als ich krank war, stand plötzlich die Nachbarin mit einer Suppe vor der Tür. In der Stadt kannte ich nicht einmal die Namen der Leute im Haus."],
+      ["f1", "Also fühlen Sie sich dort zu Hause. Herr Baumann, vermissen Sie denn gar nichts?"],
+      ["m1", "Doch, natürlich: die Ruhe und meinen Garten. Vielleicht gehe ich als Rentner wieder zurück."],
+      ["f1", "Es gibt also nicht die eine richtige Antwort. Ich glaube, es kommt darauf an, in welcher Lebensphase man gerade ist. Vielen Dank Ihnen beiden!"]
+     ],
+     "items": [
+      ["Auf dem Land bezahlt man weniger für das Wohnen.", "b", "Pagaba más por el piso pequeño que ahora por la casa."],
+      ["Mit größeren Kindern muss man viel Auto fahren.", "c", "„Ich war ein Taxifahrer!“"],
+      ["Als Jugendliche war ich vom Bus abhängig.", "a", "La presentadora creció en un pueblo."],
+      ["Ohne gutes Internet wäre der Umzug nicht möglich gewesen.", "b", "Trabaja desde casa."],
+      ["Es ist angenehm, wenn einen nicht alle kennen.", "c", "Lo que más echaba de menos era el anonimato."],
+      ["Die Hilfe der Nachbarn ist ein Vorteil.", "b", "La vecina le llevó sopa."],
+      ["Vielleicht ziehe ich im Alter wieder um.", "c", "De jubilado quizá vuelva."],
+      ["Was besser ist, hängt vom Lebensabschnitt ab.", "a", "Conclusión de la presentadora."]
+     ]
+    }
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "es": "Correo a un amigo",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie haben letzte Woche eine neue Arbeit begonnen. Ein Freund von Ihnen konnte bei Ihrer kleinen Feier nicht dabei sein, weil er verreist war.",
+   "words": [80, 80],
+   "min": 20,
+   "model": "Lieber Marco,\n\nschade, dass du bei unserer Feier nicht dabei warst! Ich möchte dir kurz von meiner neuen Arbeit erzählen. Am ersten Tag war ich sehr aufgeregt, aber alle haben mich freundlich begrüßt. Eine Kollegin hat mir das Büro gezeigt und mittags haben wir zusammen gegessen.\n\nBesonders gefällt mir, dass ich im Team arbeite, denn früher war ich immer allein. Außerdem kann ich freitags zu Hause arbeiten.\n\nWollen wir uns am Samstag treffen? Wir könnten in dem neuen Café am Park frühstücken. Dann erzählst du mir von deiner Reise!\n\nViele Grüße\nIván",
+   "points": ["Beschreiben Sie: Wie war Ihr erster Arbeitstag?", "Begründen Sie: Was gefällt Ihnen an der neuen Stelle besonders und warum?", "Machen Sie einen Vorschlag für ein Treffen."]
+  },
+  {
+   "es": "Opinión en un foro",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Handys in der Schule“ gesehen. Im Online-Gästebuch der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung.",
+   "words": [80, 80],
+   "min": 25,
+   "model": "Ich finde das Thema sehr wichtig, denn fast alle Kinder haben heute ein Handy. Ich kann Jutta teilweise zustimmen. Im Unterricht stört das Handy wirklich, weil die Schüler Nachrichten schreiben und nicht zuhören.\n\nTrotzdem bin ich gegen ein komplettes Verbot. Einerseits kann man mit dem Handy schnell etwas nachsehen, andererseits müssen Jugendliche lernen, richtig damit umzugehen. Bei uns durften wir es in der Pause benutzen und das hat gut funktioniert.\n\nMeiner Meinung nach braucht man klare Regeln: im Unterricht aus, in der Pause an. So sind alle zufrieden.",
+   "post": "Jutta, 14.03., 20.15 Uhr\nEndlich spricht mal jemand darüber! In den Pausen reden die Kinder nicht mehr miteinander, sondern starren auf ihr Display. Ich bin dafür, Handys in der Schule ganz zu verbieten. Wir sind früher auch ohne ausgekommen."
+  },
+  {
+   "es": "Correo formal corto",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie haben sich für einen Abendkurs angemeldet, der heute beginnt. Sie können aber nicht kommen. Schreiben Sie an die Kursleiterin, Frau Behrens. Entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht kommen können.",
+   "words": [40, 40],
+   "min": 15,
+   "model": "Sehr geehrte Frau Behrens,\n\nleider kann ich heute Abend nicht zum ersten Kurstermin kommen, weil mein Sohn hohes Fieber hat. Das tut mir sehr leid. Nächste Woche bin ich auf jeden Fall dabei. Könnten Sie mir bitte schreiben, was Sie heute gemacht haben?\n\nMit freundlichen Grüßen\nAlba Ferrer"
+  }
+ ],
+ "sprechen": [
+  {
+   "es": "Planear algo juntos",
+   "intro": "Planeas algo con tu compañero: propones, reaccionas y llegáis a un acuerdo.",
+   "steps": [
+    {
+     "do": "Un compañero de curso está en el hospital y queréis visitarlo. Haz la primera propuesta.",
+     "sec": 40,
+     "model": "Du, wir wollten doch Karim im Krankenhaus besuchen. Ich schlage vor, dass wir am Samstagnachmittag hingehen, weil wir da beide nicht arbeiten. Was meinst du?",
+     "show": "Einen Teilnehmer aus dem Deutschkurs im Krankenhaus besuchen\n\n– Wann besuchen? (Tag, Uhrzeit?)\n– Wie hinkommen?\n– Was mitbringen?\n– Wer kommt noch mit?\n– …"
+    },
+    {
+     "do": "Reacciona y habla de cómo ir.",
+     "sec": 40,
+     "model": "Ja, Sonntag um drei passt mir auch gut. Wir könnten mit dem Bus fahren, denn am Krankenhaus findet man schwer einen Parkplatz. Oder hast du eine bessere Idee?",
+     "hear": "Samstag ist bei mir leider schlecht, da kommt mein Bruder zu Besuch. Geht es bei dir auch am Sonntag, so gegen drei? Und wie kommen wir hin?"
+    },
+    {
+     "do": "Decidid qué llevar.",
+     "sec": 40,
+     "model": "Blumen finde ich nicht so praktisch, weil sie in manchen Zimmern verboten sind. Vielleicht wäre ein Buch besser, dann langweilt er sich nicht. Und etwas Obst. Bist du einverstanden?",
+     "hear": "Der Bus ist eine gute Idee. Was bringen wir ihm mit? Ich habe an Blumen gedacht."
+    },
+    {
+     "do": "Cierra el plan.",
+     "sec": 40,
+     "model": "Gern, je mehr Leute, desto besser. Aber höchstens vier, sonst wird es zu laut. Ich rufe Ana heute an. Also: Sonntag um drei, wir fahren mit dem Bus und ich kaufe das Buch. Super!",
+     "hear": "Ein Buch, ja, das passt zu ihm. Sollen wir noch jemanden aus dem Kurs fragen? Ana vielleicht?"
+    }
+   ]
+  },
+  {
+   "es": "Presentar un tema",
+   "intro": "Presentas un tema con cinco diapositivas, unos tres minutos.",
+   "steps": [
+    {
+     "do": "Presenta el tema con las cinco diapositivas. Habla unos tres minutos.",
+     "sec": 190,
+     "model": "Guten Tag, ich möchte Ihnen heute mein Thema vorstellen: Brauchen Kinder ein eigenes Handy? Zuerst erzähle ich von meinen Erfahrungen, dann spreche ich über die Situation in Spanien. Danach nenne ich Vor- und Nachteile und sage meine Meinung.\n\nIch selbst habe mein erstes Handy mit vierzehn bekommen. Vorher habe ich meine Freunde einfach auf der Straße getroffen, und das hat gut funktioniert.\n\nIn Spanien haben viele Kinder schon mit zehn oder elf ein Smartphone. In den meisten Schulen darf man es aber nicht benutzen.\n\nEin Vorteil ist, dass die Kinder ihre Eltern immer anrufen können. Ein Nachteil ist, dass sie weniger schlafen und sich weniger bewegen. Außerdem sehen sie manchmal Dinge, die nichts für Kinder sind. Ich finde, dass ein einfaches Handy ohne Internet bis zwölf genug ist.\n\nDamit bin ich am Ende. Vielen Dank fürs Zuhören! Haben Sie Fragen?",
+     "show": "„Mein Kind möchte ein Handy!“\nBrauchen Kinder ein eigenes Handy?\n\n1. Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.\n2. Berichten Sie von Ihrer Situation oder einem Erlebnis zum Thema.\n3. Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.\n4. Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung. Geben Sie auch Beispiele.\n5. Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörern."
+    }
+   ]
+  },
+  {
+   "es": "Comentar y preguntar",
+   "intro": "Respondes a preguntas sobre tu presentación y luego comentas la de tu compañero.",
+   "steps": [
+    {
+     "do": "Tu compañero comenta tu presentación y pregunta. Responde.",
+     "sec": 40,
+     "model": "Danke schön! Das ist eine gute Frage. Ich denke, die Eltern sollten klare Regeln machen, zum Beispiel kein Handy beim Essen und nach neun Uhr abends. Wichtig ist auch, dass sich die Eltern selbst daran halten.",
+     "hear": "Danke für deine Präsentation, das war sehr interessant. Mich würde interessieren: Was können Eltern tun, wenn das Kind zu oft am Handy ist?"
+    },
+    {
+     "do": "El examinador pregunta. Responde.",
+     "sec": 40,
+     "model": "Ja, ich glaube schon. Als ich Kind war, haben wir uns einfach getroffen. Heute verabreden sich viele nur noch online. Aber es gibt auch Kinder, die beides machen, und das finde ich gut.",
+     "hear": "Ich habe auch noch eine Frage: Glauben Sie, dass Kinder heute anders miteinander spielen als früher?"
+    },
+    {
+     "do": "Tu compañero acaba de presentar «¿Vacaciones en casa o en el extranjero?». Di qué te ha parecido y haz una pregunta.",
+     "sec": 50,
+     "model": "Vielen Dank für deine Präsentation. Ich fand besonders interessant, was du über die Ferien in deinem Dorf erzählt hast, das hat mich an meine Kindheit erinnert. Eine Frage hätte ich noch: Würdest du auch allein ins Ausland reisen?",
+     "hear": "So, das war meine Präsentation zum Thema Urlaub: Ich bleibe am liebsten in meinem Land, weil es billiger ist und ich die Umwelt schützen möchte. Vielen Dank fürs Zuhören!"
+    }
+   ]
+  }
+ ]
+}

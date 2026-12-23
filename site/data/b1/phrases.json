@@ -1,0 +1,61 @@
+[
+ {
+  "t": "Correo informal",
+  "tip": "Introducción, un párrafo por punto y cierre. Unas 80 palabras.",
+  "p": [
+   ["schade, dass du nicht dabei sein konntest!", "¡qué pena que no pudieras estar!"],
+   ["Ich möchte dir von [dem Konzert] erzählen.", "Quiero contarte cómo fue el concierto."],
+   ["Am besten hat mir [die Musik] gefallen, weil …", "Lo que más me gustó fue la música, porque…"],
+   ["Obwohl [es geregnet hat], war die Stimmung super.", "Aunque llovió, el ambiente fue genial."],
+   ["Wie wäre es, wenn wir uns [am Freitag] treffen?", "¿Qué tal si quedamos el viernes?"],
+   ["Melde dich bald!", "¡Escríbeme pronto!"]
+  ]
+ },
+ {
+  "t": "Opinar en un foro",
+  "tip": "Postura, dos razones, un ejemplo tuyo y una conclusión.",
+  "p": [
+   ["Ich finde das Thema sehr wichtig, denn …", "El tema me parece muy importante, pues…"],
+   ["Ich bin der Meinung, dass …", "Opino que…"],
+   ["Da kann ich [Jutta] nur teilweise zustimmen.", "Solo puedo dar la razón a Jutta en parte."],
+   ["Einerseits …, andererseits …", "Por un lado…, por otro…"],
+   ["Ein weiterer Vorteil ist, dass …", "Otra ventaja es que…"],
+   ["Ich habe die Erfahrung gemacht, dass …", "Mi experiencia es que…"],
+   ["Zusammenfassend kann man sagen, dass …", "En resumen, se puede decir que…"]
+  ]
+ },
+ {
+  "t": "Correo formal",
+  "p": [
+   ["Leider kann ich den Termin am [Montag] nicht wahrnehmen.", "Por desgracia no puedo acudir a la cita del lunes."],
+   ["Ich bitte Sie um Entschuldigung.", "Le pido disculpas."],
+   ["Wäre es möglich, den Termin zu verschieben?", "¿Sería posible aplazar la cita?"],
+   ["Ich würde [Dienstag nach 16 Uhr] vorschlagen.", "Propondría el martes después de las 16 h."],
+   ["Vielen Dank für Ihr Verständnis.", "Gracias por su comprensión."]
+  ]
+ },
+ {
+  "t": "Presentación oral",
+  "tip": "Anuncia la estructura al principio y repite los verbos de enlace entre diapositivas.",
+  "p": [
+   ["In meiner Präsentation geht es um [Handys].", "Mi presentación trata de los móviles."],
+   ["Zuerst spreche ich über …, danach über …", "Primero hablaré de…, después de…"],
+   ["Ich komme jetzt zum nächsten Punkt.", "Paso al siguiente punto."],
+   ["In meinem Heimatland ist es so, dass …", "En mi país ocurre que…"],
+   ["Ein Vorteil ist, dass … Ein Nachteil ist, dass …", "Una ventaja es que… Una desventaja es que…"],
+   ["Ich danke Ihnen für Ihre Aufmerksamkeit.", "Gracias por su atención."],
+   ["Haben Sie noch Fragen?", "¿Tienen preguntas?"]
+  ]
+ },
+ {
+  "t": "Reaccionar y preguntar",
+  "p": [
+   ["Danke für deine Präsentation. Besonders interessant fand ich …", "Gracias por tu presentación. Me pareció especialmente interesante…"],
+   ["Mich würde noch interessieren, ob …", "También me gustaría saber si…"],
+   ["Das ist eine gute Frage.", "Es una buena pregunta."],
+   ["Wenn ich dich richtig verstehe, meinst du, dass …", "Si te entiendo bien, opinas que…"],
+   ["Da bin ich anderer Meinung, weil …", "Ahí pienso distinto, porque…"],
+   ["Einverstanden, so machen wir es!", "¡De acuerdo, lo hacemos así!"]
+  ]
+ }
+]
