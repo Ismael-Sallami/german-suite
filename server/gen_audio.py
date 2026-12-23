@@ -14,7 +14,6 @@ import re
 import subprocess
 import sys
 import time
-import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -32,11 +31,8 @@ RATE = 22050
 _loaded = {}
 
 
-def recompose(phonemes):
-    return [c for c in unicodedata.normalize("NFC", "".join(phonemes)) if c != "\u0303"]
-
-
 def voice(key):
+    # Piper avisa de que falta el símbolo «̧»: es normal. Las voces «low» se entrenaron sin él y pronuncian bien «ich».
     if key not in _loaded:
         name = VOICES[key]
         path = CACHE / f"de_DE-{name}.onnx"
@@ -47,11 +43,7 @@ def voice(key):
                 url = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/{speaker}/{quality}/{f.name}"
                 print("Descargando", f.name, flush=True)
                 urllib.request.urlretrieve(url, f)
-        _loaded[key] = v = PiperVoice.load(str(path))
-        if "\u0327" not in v.config.phoneme_id_map:
-            # Piper separa «ç» (el sonido de «ich») en dos símbolos y estas voces solo conocen el compuesto.
-            original = v.phonemize
-            v.phonemize = lambda text: [recompose(p) for p in original(text)]
+        _loaded[key] = PiperVoice.load(str(path))
     return _loaded[key]
 
 
