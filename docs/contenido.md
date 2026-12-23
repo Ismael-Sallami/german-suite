@@ -23,4 +23,4 @@ Todo está en `site/data/<nivel>/` (`a1`, `a2`, `b1`). `tests/check-content.mjs`
 
 ## Audio
 
-`server/gen_audio.py` lee los guiones y crea `site/audio/<nivel>/e<N>/h<teil>-<texto>.mp3`, `s<teil>-<paso>.mp3` y `w/<palabra>.mp3`. En los guiones, los números van con letras. Voces: `m1`, `m2`, `f1`, `f2`, `f3`.
+`server/gen_audio.py` lee los guiones y crea `site/audio/<nivel>/e<N>/h<teil>-<texto>.mp3`, `s<teil>-<paso>.mp3` y `w/<palabra>.mp3`. En los guiones, los números van con letras. Voces: `m1`, `m2`, `f1`, `f2`.

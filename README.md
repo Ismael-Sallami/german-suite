@@ -52,6 +52,6 @@ Este proyecto no tiene relación con el Goethe-Institut ni con Deutsche Welle.
 ## Créditos
 
 - Vídeos incrustados desde YouTube: *Nicos Weg* (Deutsche Welle), Easy German, Comprehensible German, Chill German y Learn German with Anja. Los derechos son de sus autores.
-- Voces: [Piper](https://github.com/OHF-Voice/piper1-gpl) con los modelos Thorsten y Kerstin (CC0) y Eva K, Karlsson y Ramona ([M-AILABS](https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/)).
+- Voces: [Piper](https://github.com/OHF-Voice/piper1-gpl) con los modelos Thorsten y Kerstin (CC0) y Eva K y Karlsson ([M-AILABS](https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/)).
 
 Código con licencia [MIT](LICENSE). Autor: Ismael Sallami Moreno.

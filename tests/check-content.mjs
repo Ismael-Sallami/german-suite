@@ -69,7 +69,7 @@ for (const l of LEVELS) {
       e[m].forEach((t, i) => {
         const at = `${at0} ${m} ${i + 1}`, items = t.blocks.flatMap((b) => b.items);
         ok(items.length === F[m][i], `${at}: ${items.length} preguntas`); ok(t.intro && t.es, `${at}: falta la introducción`);
-        if (m === "hoeren") { ok(t.plays === F.plays[i], `${at}: reproducciones`); t.blocks.forEach((b, k) => { ok(b.script.length && b.script.every(([v, s]) => /^[mf][123]$/.test(v) && s), `${at}: guion ${k + 1}`); ok(!/\d/.test(b.script.map((x) => x[1]).join("")), `${at}: cifras en el guion ${k + 1} (escríbelas con letras)`); audio(`${l}/e${e.n}/h${i + 1}-${k + 1}.mp3`); }); }
+        if (m === "hoeren") { ok(t.plays === F.plays[i], `${at}: reproducciones`); t.blocks.forEach((b, k) => { ok(b.script.length && b.script.every(([v, s]) => /^[mf][12]$/.test(v) && s), `${at}: guion ${k + 1}`); ok(!/\d/.test(b.script.map((x) => x[1]).join("")), `${at}: cifras en el guion ${k + 1} (escríbelas con letras)`); audio(`${l}/e${e.n}/h${i + 1}-${k + 1}.mp3`); }); }
         if (t.options) {
           const keys = t.options.filter((o) => !o.ex).map((o) => o.k); if (t.none) keys.push("x");
           items.forEach(([q, a, why]) => ok(q && keys.includes(a) && why, `${at}: «${q}» → ${a}`));
