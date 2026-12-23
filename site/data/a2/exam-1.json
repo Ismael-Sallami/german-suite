@@ -1,0 +1,441 @@
+{
+ "level": "a2",
+ "n": 1,
+ "title": "Modelltest 1",
+ "lesen": [
+  {
+   "es": "Artículo de prensa",
+   "intro": "Lee el artículo y elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Mit 58 noch einmal zur Schule",
+     "text": "Jeden Morgen um halb acht steigt Renate Holm in den Bus. In ihrem Rucksack hat sie Hefte, Stifte und ein Pausenbrot. Die anderen Schüler im Bus sind 16 oder 17, Renate ist 58 Jahre alt.\n\nMit 15 hat sie die Schule verlassen, weil ihre Eltern einen Bauernhof hatten und Hilfe brauchten. Später hat sie geheiratet, zwei Kinder bekommen und 25 Jahre lang in einer Bäckerei gearbeitet. „Die Arbeit war gut, aber ich habe immer gern gelesen und wollte mehr wissen“, erzählt sie.\n\nVor zwei Jahren hat die Bäckerei geschlossen. Ihre Tochter hatte dann die Idee: „Mama, mach doch dein Abitur!“ Zuerst hat Renate gelacht. Dann hat sie im Internet eine Schule für Erwachsene gefunden, aber die war zu weit weg. Das Gymnasium in ihrer Stadt hat schließlich Ja gesagt.\n\nDie Mitschüler waren am Anfang überrascht. Heute sitzen sie in der Pause oft bei ihr, denn Renate kann gut zuhören. In Geschichte ist sie die Beste der Klasse, nur Mathematik findet sie schwer. Dabei hilft ihr der 17-jährige Emre. Dafür bringt sie ihm Kuchen mit.\n\nNächstes Jahr macht sie die Prüfungen. Und danach? „Dann möchte ich studieren. Aber erst fahre ich mit meinem Mann ans Meer.“",
+     "style": "article",
+     "items": [
+      ["Renate hat die Schule früh verlassen, weil …", ["sie schlechte Noten hatte.", "sie zu Hause helfen musste.", "sie ein Kind bekommen hat."], 1, "Sus padres tenían una granja y necesitaban ayuda."],
+      ["Wer hatte die Idee mit dem Abitur?", ["Ihre Tochter", "Ihr Mann", "Ihr Chef"], 0, "„Ihre Tochter hatte dann die Idee.“"],
+      ["Renate geht jetzt …", ["auf eine Schule für Erwachsene.", "in einen Internetkurs.", "auf ein normales Gymnasium."], 2, "La escuela de adultos estaba demasiado lejos."],
+      ["Was ist für Renate schwierig?", ["Geschichte", "Mathematik", "Die Pausen"], 1, "„Nur Mathematik findet sie schwer.“"],
+      ["Was macht Renate direkt nach den Prüfungen?", ["Sie macht Urlaub.", "Sie beginnt ein Studium.", "Sie arbeitet in einer Bäckerei."], 0, "Antes de estudiar se va al mar con su marido."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Panel de información",
+   "intro": "Lee las tareas y el panel. ¿Adónde vas? Elige a, b o c.",
+   "blocks": [
+    {
+     "title": "Kaufhaus Merkur",
+     "text": "4. Stock: Restaurant · Kundentoiletten · Reisebüro · Friseur\n3. Stock: Möbel · Lampen · Teppiche · Bettwäsche · Handtücher\n2. Stock: Herrenmode · Sportkleidung · Fahrräder · Koffer und Taschen\n1. Stock: Damenmode · Kinderkleidung · Spielzeug · Schuhe\nErdgeschoss: Parfüm · Schmuck und Uhren · Zeitungen · Bücher · Information\nUntergeschoss: Lebensmittel · Haushaltsgeräte · Computer und Handys · Schlüsseldienst",
+     "style": "article",
+     "items": [
+      ["Ihr Neffe wird fünf. Sie möchten ihm ein Spiel schenken.", ["Erdgeschoss", "1. Stock", "anderer Stock"], 1, "Spielzeug: juguetes, primera planta."],
+      ["Sie brauchen eine neue Kaffeemaschine.", ["3. Stock", "4. Stock", "anderer Stock"], 2, "Haushaltsgeräte está en el sótano."],
+      ["Sie möchten eine Reise nach Griechenland buchen.", ["2. Stock", "4. Stock", "anderer Stock"], 1, "Reisebüro, cuarta planta. En la segunda solo hay maletas."],
+      ["Sie suchen einen Roman für den Urlaub.", ["Erdgeschoss", "1. Stock", "anderer Stock"], 0, "Bücher, planta baja."],
+      ["Ihre Freundin sucht Laufschuhe und eine Sporthose.", ["Untergeschoss", "3. Stock", "anderer Stock"], 2, "Sportkleidung, segunda planta."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Correo electrónico",
+   "intro": "Lee el correo y elige a, b o c.",
+   "blocks": [
+    {
+     "text": "Liebe Katrin,\n\nentschuldige, dass ich so lange nicht geschrieben habe. Bei mir ist viel passiert! Du weißt ja, dass ich in Stuttgart in einem Hotel gearbeitet habe. Die Kollegen waren nett, aber ich musste fast jedes Wochenende arbeiten. Im März habe ich deshalb gekündigt.\n\nJetzt wohne ich in Freiburg und arbeite in einem Kindergarten. Ich verdiene ein bisschen weniger, aber ich habe endlich Zeit für mich. Eine Wohnung habe ich noch nicht gefunden. Im Moment wohne ich bei meinem Cousin Paul. Er hat ein großes Haus mit Garten, aber leider auch drei Hunde – und du weißt ja, wie gern ich Hunde habe … Nachts schlafe ich kaum!\n\nAm Wochenende fahre ich oft mit dem Rad in die Berge. Letzten Sonntag hatte ich Pech: Es hat plötzlich stark geregnet und mein Handy ist nass geworden. Jetzt ist es kaputt. Bitte schreib mir also eine E-Mail und ruf nicht an.\n\nIm September habe ich Geburtstag, das vergisst du ja nie. Ich möchte kein großes Fest, aber ich würde mich freuen, wenn du ein paar Tage kommst. Bring gute Schuhe mit, wir gehen wandern!\n\nLiebe Grüße\nMiriam",
+     "style": "mail",
+     "items": [
+      ["Miriam hat im Hotel gekündigt, weil …", ["die Kollegen unfreundlich waren.", "sie zu wenig verdient hat.", "sie am Wochenende arbeiten musste."], 2, "Los compañeros eran simpáticos; el problema eran los fines de semana."],
+      ["Miriam wohnt jetzt …", ["bei einem Verwandten.", "in einer eigenen Wohnung.", "im Kindergarten."], 0, "En casa de su primo Paul."],
+      ["Was stört Miriam im Haus?", ["Der Garten", "Die Hunde", "Die Kinder"], 1, "Lo dice con ironía: por la noche apenas duerme."],
+      ["Katrin soll Miriam …", ["anrufen.", "besuchen und ein Handy mitbringen.", "eine E-Mail schreiben."], 2, "El móvil está roto: „ruf nicht an“."],
+      ["Was plant Miriam für ihren Geburtstag?", ["Ein großes Fest", "Eine Wanderung mit Katrin", "Eine Reise nach Stuttgart"], 1, "Nada de gran fiesta: ir de senderismo."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Anuncios",
+   "intro": "Cinco personas buscan algo en internet. ¿Qué anuncio le va a cada una? Un anuncio ya está usado en el ejemplo. Para una persona no hay solución: marca X.",
+   "none": "X",
+   "options": [
+    {
+     "k": "a",
+     "title": "www.kochstudio-nord.example",
+     "text": "Kochen wie in Italien: Kurs für Anfänger, immer samstags 10–14 Uhr. Alle Zutaten sind im Preis dabei."
+    },
+    {
+     "k": "b",
+     "title": "www.babysitter-boerse.example",
+     "text": "Sie gehen abends aus? Studentinnen und Studenten passen auf Ihre Kinder auf. Auch kurzfristig!",
+     "ex": true
+    },
+    {
+     "k": "c",
+     "title": "www.computer-hilfe-zuhause.example",
+     "text": "Ihr Computer macht Probleme? Wir kommen zu Ihnen nach Hause, auch abends und am Wochenende."
+    },
+    {
+     "k": "d",
+     "title": "www.partyraum-mieten.example",
+     "text": "Raum für bis zu 80 Personen, mit Küche und Musikanlage. Ab 150 Euro pro Abend. Bis 2 Uhr geöffnet."
+    },
+    {
+     "k": "e",
+     "title": "www.catering-lecker.example",
+     "text": "Wir kochen für Ihr Fest! Warme und kalte Speisen, auch vegetarisch. Lieferung ab 20 Personen."
+    },
+    {
+     "k": "f",
+     "title": "www.gebrauchte-computer.example",
+     "text": "Laptops und Computer, ein bis drei Jahre alt, geprüft, mit Garantie. Ab 120 Euro."
+    }
+   ],
+   "blocks": [
+    {
+     "items": [
+      ["Tanja feiert ihren 40. Geburtstag mit 60 Gästen. Ihre Wohnung ist zu klein.", "d", "Sala para 80 personas."],
+      ["Oskar braucht für die Schule einen billigen Laptop.", "f", "Portátiles usados desde 120 euros."],
+      ["Frau Demir möchte lernen, wie man indisch kocht. Sie hat nur unter der Woche Zeit.", "x", "El curso es de cocina italiana y en sábado: no hay anuncio."],
+      ["Herr Baum kann seit gestern nicht mehr ins Internet. Er kann das Haus nicht verlassen.", "c", "Van a casa."],
+      ["Familie Lutz hat am Sonntag 25 Gäste und keine Lust zu kochen.", "e", "Catering a partir de 20 personas."]
+     ]
+    }
+   ]
+  }
+ ],
+ "hoeren": [
+  {
+   "es": "Radio, avisos y buzón de voz",
+   "intro": "Escucha cinco textos cortos y elige a, b o c.",
+   "plays": 2,
+   "preview": 20,
+   "blocks": [
+    {
+     "script": [
+      ["f1", "Und nun das Wetter für morgen. Im Norden bleibt es den ganzen Tag trocken und sonnig bei achtzehn Grad. Im Süden regnet es am Vormittag, erst am späten Nachmittag kommt die Sonne. In den Bergen kann es sogar schneien."]
+     ],
+     "items": [
+      ["Wie wird das Wetter morgen im Süden am Vormittag?", ["Sonnig", "Regnerisch", "Es schneit"], 1, "En el sur llueve por la mañana; la nieve es en la montaña."]
+     ]
+    },
+    {
+     "script": [
+      ["m1", "Hallo Sabine, hier ist Georg. Wir wollten doch heute Abend zusammen kochen. Ich habe alles eingekauft, aber mein Herd funktioniert nicht. Können wir das bei dir machen? Ich bringe alles mit. Ruf mich bitte zurück!"]
+     ],
+     "items": [
+      ["Was möchte Georg?", ["Bei Sabine kochen", "Den Termin absagen", "Ins Restaurant gehen"], 0, "Su cocina no funciona: „Können wir das bei dir machen?“"]
+     ]
+    },
+    {
+     "script": [
+      ["f2", "Liebe Fahrgäste, wegen eines Unfalls fahren zurzeit keine Straßenbahnen zwischen Hauptbahnhof und Universität. Bitte benutzen Sie den Ersatzbus. Er fährt alle zehn Minuten vor dem Hauptbahnhof ab. Die U-Bahn fährt normal."]
+     ],
+     "items": [
+      ["Wie kommt man jetzt vom Bahnhof zur Universität?", ["Mit der Straßenbahn", "Zu Fuß", "Mit dem Bus"], 2, "Ersatzbus: autobús sustituto."]
+     ]
+    },
+    {
+     "script": [
+      ["m2", "Guten Tag, Frau Arslan, hier ist die Stadtbibliothek. Sie haben noch zwei Bücher von uns. Die Bücher müssen Sie bis Freitag zurückbringen, sonst kostet es drei Euro pro Woche. Verlängern können Sie leider nicht mehr, denn ein anderer Leser wartet schon."]
+     ],
+     "items": [
+      ["Was soll Frau Arslan tun?", ["Drei Euro bezahlen", "Die Bücher zurückgeben", "Die Bücher verlängern"], 1, "Hasta el viernes; ya no se puede renovar."]
+     ]
+    },
+    {
+     "script": [
+      ["f1", "Radio Stadtwelle, die Tipps fürs Wochenende: Am Samstag öffnet der neue Tierpark. Erwachsene zahlen zwölf Euro, Kinder sechs. Und jetzt aufgepasst: Wer am Samstag Geburtstag hat, kommt kostenlos hinein!"]
+     ],
+     "items": [
+      ["Wer muss am Samstag nichts bezahlen?", ["Geburtstagskinder", "Alle Kinder", "Familien"], 0, "Quien cumple años ese día entra gratis."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Una conversación, cinco días",
+   "intro": "Escucha una conversación. ¿Qué pasa cada día? Cada letra se usa una sola vez.",
+   "plays": 1,
+   "preview": 30,
+   "options": [
+    {
+     "k": "a",
+     "title": "🏊 schwimmen gehen"
+    },
+    {
+     "k": "b",
+     "title": "🛒 einkaufen",
+     "ex": true
+    },
+    {
+     "k": "c",
+     "title": "🎬 ins Kino gehen"
+    },
+    {
+     "k": "d",
+     "title": "🧹 die Wohnung putzen"
+    },
+    {
+     "k": "e",
+     "title": "🚲 eine Radtour machen"
+    },
+    {
+     "k": "f",
+     "title": "🍲 Freunde zum Essen einladen"
+    },
+    {
+     "k": "g",
+     "title": "🦷 zum Zahnarzt gehen"
+    },
+    {
+     "k": "h",
+     "title": "📚 für die Prüfung lernen"
+    },
+    {
+     "k": "i",
+     "title": "🎸 zum Konzert gehen"
+    }
+   ],
+   "blocks": [
+    {
+     "script": [
+      ["m1", "Hallo Nora! Na, was machst du diese Woche? Ich habe Urlaub."],
+      ["f2", "Hallo Finn! Du Glücklicher. Bei mir ist viel los. Heute, am Montag, muss ich noch einkaufen, mein Kühlschrank ist leer."],
+      ["m1", "Und morgen? Gehen wir am Dienstag ins Kino?"],
+      ["f2", "Am Dienstag geht es nicht, da habe ich einen Termin beim Zahnarzt. Danach tut mir bestimmt alles weh."],
+      ["m1", "Oh je. Und am Mittwoch? Da gehe ich schwimmen, komm doch mit!"],
+      ["f2", "Schwimmen, das wäre schön, aber am Donnerstag habe ich eine Prüfung. Am Mittwoch muss ich den ganzen Tag lernen."],
+      ["m1", "Verstehe. Dann hast du ja am Donnerstagabend frei. Das müssen wir feiern! Im Park spielt eine Band."],
+      ["f2", "Ein Konzert? Super Idee, da komme ich mit. Endlich mal wieder Musik!"],
+      ["m1", "Und am Freitag machen wir eine Radtour?"],
+      ["f2", "Lieber am Samstag. Am Freitag kommen meine Eltern, da muss ich vorher die ganze Wohnung putzen."],
+      ["m1", "Gut, also am Samstag mit dem Rad an den See. Und wenn es regnet?"],
+      ["f2", "Dann fahren wir trotzdem. Es wird schon nicht regnen!"]
+     ],
+     "items": [
+      ["Dienstag", "g", "Cita con el dentista; el cine lo propone Finn y no puede."],
+      ["Mittwoch", "h", "Estudia todo el día para el examen del jueves."],
+      ["Donnerstag", "i", "Concierto en el parque."],
+      ["Freitag", "d", "Limpia porque vienen sus padres."],
+      ["Samstag", "e", "La ruta en bici se pasa al sábado."]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Conversaciones cortas",
+   "intro": "Escucha cinco conversaciones cortas y elige a, b o c.",
+   "plays": 1,
+   "preview": 25,
+   "blocks": [
+    {
+     "script": [
+      ["f1", "Was ziehst du heute Abend an? Das blaue Kleid?"],
+      ["f2", "Das ist mir zu kurz. Und der Rock ist in der Wäsche. Ich nehme die schwarze Hose."]
+     ],
+     "items": [
+      ["Was zieht die Frau an?", ["👗 Ein Kleid", "👖 Eine Hose", "🩱 Einen Rock"], 1, "Vestido demasiado corto, falda en la colada."]
+     ]
+    },
+    {
+     "script": [
+      ["m2", "Entschuldigung, ich habe gestern hier im Café etwas liegen lassen."],
+      ["f1", "Ja? Wir haben einen Schirm und eine Brille gefunden."],
+      ["m2", "Nein, ich suche mein Buch."],
+      ["f1", "Moment … ja, hier, das lag am Fenster."]
+     ],
+     "items": [
+      ["Was hat der Mann vergessen?", ["📖 Ein Buch", "👓 Eine Brille", "☂️ Einen Schirm"], 0, "Las gafas y el paraguas son de otros."]
+     ]
+    },
+    {
+     "script": [
+      ["m1", "Wie war es am See? Seid ihr mit dem Boot gefahren?"],
+      ["f2", "Nein, es war zu windig. Wir sind um den See gewandert."],
+      ["m1", "Und gebadet habt ihr nicht?"],
+      ["f2", "Bei zehn Grad? Bestimmt nicht!"]
+     ],
+     "items": [
+      ["Was haben die Leute am See gemacht?", ["⛵ Boot gefahren", "🏊 Gebadet", "🥾 Gewandert"], 2, "Demasiado viento para el barco y demasiado frío para bañarse."]
+     ]
+    },
+    {
+     "script": [
+      ["f1", "Soll ich dir etwas aus der Bäckerei mitbringen?"],
+      ["m2", "Ja, bitte. Aber kein Brot, das habe ich noch."],
+      ["f1", "Brötchen?"],
+      ["m2", "Nein, etwas Süßes. Ein Stück Käsekuchen!"]
+     ],
+     "items": [
+      ["Was soll die Frau mitbringen?", ["🍞 Brot", "🍰 Kuchen", "🥐 Brötchen"], 1, "Quiere algo dulce."]
+     ]
+    },
+    {
+     "script": [
+      ["m1", "Wo treffen wir uns morgen? Vor dem Theater?"],
+      ["f1", "Da finde ich nie einen Parkplatz. Lieber an der Brücke, neben der Kirche."],
+      ["m1", "Also an der Kirche?"],
+      ["f1", "Nein, direkt auf der Brücke. Dort sehen wir uns sofort."]
+     ],
+     "items": [
+      ["Wo treffen sich die beiden?", ["🎭 Vor dem Theater", "⛪ An der Kirche", "🌉 Auf der Brücke"], 2, "„Direkt auf der Brücke.“"]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Entrevista",
+   "intro": "Escucha la entrevista. Marca Ja o Nein.",
+   "plays": 2,
+   "preview": 30,
+   "blocks": [
+    {
+     "who": {
+      "f1": "Moderatorin",
+      "m1": "Herr Akin"
+     },
+     "script": [
+      ["f1", "Guten Tag, liebe Hörerinnen und Hörer. Heute ist Herr Akin bei uns im Studio. Er arbeitet als Busfahrer. Herr Akin, wie lange machen Sie das schon?"],
+      ["m1", "Guten Tag! Seit acht Jahren. Vorher war ich Mechaniker und habe die Busse repariert."],
+      ["f1", "Warum haben Sie gewechselt?"],
+      ["m1", "In der Werkstatt war ich viel allein. Ich wollte mehr Kontakt zu Menschen."],
+      ["f1", "Und haben Sie den jetzt?"],
+      ["m1", "Oh ja! Viele Fahrgäste kenne ich gut. Eine ältere Dame bringt mir jeden Freitag Kekse mit."],
+      ["f1", "Wie schön! Sie müssen aber sicher früh aufstehen."],
+      ["m1", "Ja, oft um drei Uhr. Aber das macht mir nichts aus. Dafür bin ich mittags zu Hause und kann mit meinen Kindern essen."],
+      ["f1", "Was ist schwierig an Ihrer Arbeit?"],
+      ["m1", "Der Verkehr in der Stadt. Manchmal komme ich zu spät und dann sind die Leute böse. Das ist nicht schön."],
+      ["f1", "Fahren Sie in Ihrer Freizeit auch gern Auto?"],
+      ["m1", "Ich habe gar kein Auto. Ich fahre Fahrrad. Und im Urlaub nehmen wir den Zug."],
+      ["f1", "Vielen Dank für das Gespräch, Herr Akin."]
+     ],
+     "items": [
+      ["Herr Akin war schon immer Busfahrer.", "jn", false, "Antes era mecánico."],
+      ["Er wollte mit mehr Menschen zu tun haben.", "jn", true, "„Ich wollte mehr Kontakt zu Menschen.“"],
+      ["Das frühe Aufstehen ist für ihn ein Problem.", "jn", false, "„Das macht mir nichts aus“: no le importa."],
+      ["Er isst mittags mit seinen Kindern.", "jn", true, "A mediodía ya está en casa."],
+      ["In der Freizeit fährt er viel Auto.", "jn", false, "No tiene coche; va en bici."]
+     ]
+    }
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "es": "SMS o mensaje",
+   "type": "write",
+   "intro": "",
+   "prompt": "Sie sind auf dem Weg zu Ihrem Freund Jonas und kommen zu spät. Schreiben Sie ihm eine SMS.",
+   "points": ["Entschuldigen Sie sich, dass Sie zu spät kommen.", "Schreiben Sie, warum.", "Nennen Sie eine neue Uhrzeit."],
+   "words": [20, 30],
+   "min": 15,
+   "model": "Hallo Jonas, tut mir leid, ich komme zu spät! Mein Bus hatte einen Unfall und ich muss auf den nächsten warten. Ich bin um halb acht bei dir. Bis gleich!"
+  },
+  {
+   "es": "Correo formal",
+   "type": "write",
+   "intro": "",
+   "prompt": "Ihre Chefin, Frau Lorenz, hat Ihnen eine E-Mail geschrieben und Sie zu einem Sommerfest in der Firma eingeladen. Schreiben Sie Frau Lorenz eine E-Mail.",
+   "points": ["Bedanken Sie sich und sagen Sie, dass Sie kommen.", "Sagen Sie, dass Sie jemanden mitbringen möchten. Wen?", "Fragen Sie nach dem Weg."],
+   "words": [30, 40],
+   "min": 15,
+   "model": "Sehr geehrte Frau Lorenz,\n\nvielen Dank für die Einladung zum Sommerfest. Ich komme sehr gern. Darf ich meine Frau mitbringen? Sie möchte meine Kollegen kennenlernen. Wie komme ich am besten zum Fest? Gibt es dort einen Parkplatz?\n\nMit freundlichen Grüßen\nDavid Romero"
+  }
+ ],
+ "sprechen": [
+  {
+   "es": "Preguntas personales",
+   "intro": "Haces preguntas con cuatro tarjetas y respondes a las de tu compañero.",
+   "steps": [
+    {
+     "do": "Haz una pregunta con esta tarjeta.",
+     "sec": 15,
+     "model": "Wann haben Sie Geburtstag?",
+     "show": "Fragen zur Person\n\nGeburtstag?"
+    },
+    {
+     "do": "Haz una pregunta con esta tarjeta.",
+     "sec": 15,
+     "model": "Wo wohnen Sie? Seit wann wohnen Sie dort?",
+     "show": "Fragen zur Person\n\nWohnort?"
+    },
+    {
+     "do": "Haz una pregunta con esta tarjeta.",
+     "sec": 15,
+     "model": "Was sind Sie von Beruf?",
+     "show": "Fragen zur Person\n\nBeruf?"
+    },
+    {
+     "do": "Haz una pregunta con esta tarjeta.",
+     "sec": 15,
+     "model": "Was machen Sie gern in Ihrer Freizeit?",
+     "show": "Fragen zur Person\n\nHobby?"
+    },
+    {
+     "do": "Responde a tu compañero.",
+     "sec": 20,
+     "model": "Ich habe zwei Geschwister: einen Bruder und eine Schwester. Sie sind jünger als ich.",
+     "hear": "Haben Sie Geschwister?"
+    },
+    {
+     "do": "Responde a tu compañero.",
+     "sec": 20,
+     "model": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+     "hear": "Warum lernen Sie Deutsch?"
+    }
+   ]
+  },
+  {
+   "es": "Contar algo de tu vida",
+   "intro": "Hablas sobre un tema con ayuda de cuatro ideas y respondes a una o dos preguntas.",
+   "steps": [
+    {
+     "do": "Habla de este tema durante un minuto o un minuto y medio. Usa las cuatro ideas.",
+     "sec": 90,
+     "model": "Ich verdiene nicht viel, deshalb muss ich aufpassen. Das meiste Geld brauche ich für die Miete und für Lebensmittel. Kleidung kaufe ich nur zweimal im Jahr, am liebsten im Angebot. Reisen ist mir wichtiger: Letztes Jahr war ich in Portugal. Jeden Monat spare ich hundert Euro, weil ich ein Fahrrad kaufen möchte.",
+     "hear": "Bitte erzählen Sie: Was machen Sie mit Ihrem Geld?",
+     "show": "Was machen Sie mit Ihrem Geld?\n\n• Kleidung?   • Reisen?\n• Sparen?   • Miete und Essen?"
+    },
+    {
+     "do": "Responde a la pregunta del examinador.",
+     "sec": 30,
+     "model": "Ja, einmal habe ich ein teures Handy gekauft und nach zwei Monaten war es kaputt. Das war dumm.",
+     "hear": "Haben Sie schon einmal etwas gekauft und sich danach geärgert?"
+    }
+   ]
+  },
+  {
+   "es": "Planear algo juntos",
+   "intro": "Buscas con tu compañero una hora o un plan que os vaya bien a los dos.",
+   "steps": [
+    {
+     "do": "Queréis comprar juntos un regalo para Paula el sábado. Esta es tu agenda. Propón una hora.",
+     "sec": 30,
+     "model": "Hallo! Wir müssen noch ein Geschenk für Paula kaufen. Hast du am Samstag um elf Uhr Zeit?",
+     "show": "Samstag\n\n8–10 Uhr   Wohnung putzen\n10–12 Uhr   frei\n12–13 Uhr   Mittagessen bei Oma\n14–16 Uhr   Fußball\n16–18 Uhr   frei\n19 Uhr   Kino mit Leo"
+    },
+    {
+     "do": "Reacciona y propón otra hora.",
+     "sec": 30,
+     "model": "Schade. Von zwei bis vier spiele ich Fußball. Aber um vier habe ich Zeit. Geht das bei dir?",
+     "hear": "Um elf? Da kann ich leider nicht, ich habe bis eins einen Deutschkurs. Wie wäre es um halb drei?"
+    },
+    {
+     "do": "Llegad a un acuerdo: lugar y regalo.",
+     "sec": 40,
+     "model": "Ja, sehr gut, um halb fünf. Treffen wir uns vor dem Kaufhaus? Paula liest gern. Wir könnten ihr ein Buch schenken.",
+     "hear": "Um vier bin ich noch beim Friseur, aber um halb fünf kann ich. Wo treffen wir uns? Und was schenken wir ihr?"
+    },
+    {
+     "do": "Cierra el plan.",
+     "sec": 20,
+     "model": "Gute Idee, zwanzig Euro sind okay. Dann bis Samstag um halb fünf vor dem Kaufhaus!",
+     "hear": "Ein Buch finde ich gut. Aber bitte nicht mehr als zwanzig Euro, ja?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+[
+ {
+  "t": "Mensaje corto",
+  "p": [
+   ["Tut mir leid, ich komme [später].", "Lo siento, llego más tarde."],
+   ["Mein [Zug] hat Verspätung.", "Mi tren va con retraso."],
+   ["Können wir uns um [acht] treffen?", "¿Podemos quedar a las ocho?"],
+   ["Kannst du mir bitte helfen?", "¿Puedes ayudarme, por favor?"],
+   ["Sag mir bitte Bescheid.", "Avísame, por favor."],
+   ["Bis gleich! / Bis bald!", "¡Hasta ahora! / ¡Hasta pronto!"]
+  ]
+ },
+ {
+  "t": "Correo formal",
+  "tip": "Sehr geehrte (mujer) y Sehr geehrter (hombre). Al final, Mit freundlichen Grüßen, sin coma.",
+  "p": [
+   ["Sehr geehrte Frau [Lorenz],", "Estimada señora Lorenz:"],
+   ["Sehr geehrter Herr [Fuchs],", "Estimado señor Fuchs:"],
+   ["vielen Dank für Ihre E-Mail.", "muchas gracias por su correo."],
+   ["leider kann ich nicht kommen, weil [ich arbeiten muss].", "por desgracia no puedo ir porque tengo que trabajar."],
+   ["Könnten wir einen neuen Termin finden?", "¿Podríamos buscar otra cita?"],
+   ["Ich hätte noch eine Frage: [Wo ist das Fest]?", "Tengo otra pregunta: ¿dónde es la fiesta?"],
+   ["Ich freue mich auf Ihre Antwort.", "Espero su respuesta."],
+   ["Mit freundlichen Grüßen", "Atentamente,"]
+  ]
+ },
+ {
+  "t": "Contar algo de tu vida",
+  "p": [
+   ["Ich möchte über [mein Wochenende] sprechen.", "Quiero hablar de mi fin de semana."],
+   ["Normalerweise [stehe] ich [spät] auf.", "Normalmente me levanto tarde."],
+   ["Zuerst …, danach …, am Ende …", "Primero…, después…, al final…"],
+   ["Das mache ich gern, weil [es Spaß macht].", "Me gusta hacerlo porque es divertido."],
+   ["Manchmal [gehe ich ins Kino], aber nicht so oft.", "A veces voy al cine, pero no tanto."],
+   ["Das finde ich [wichtig].", "Eso me parece importante."]
+  ]
+ },
+ {
+  "t": "Planear juntos",
+  "tip": "Propón, pregunta y reacciona a lo que oyes. Acaba repitiendo el acuerdo.",
+  "p": [
+   ["Hast du am [Samstag] um [elf] Zeit?", "¿Tienes tiempo el sábado a las once?"],
+   ["Wie wäre es um [drei Uhr]?", "¿Qué tal a las tres?"],
+   ["Wir könnten [ein Buch] kaufen.", "Podríamos comprar un libro."],
+   ["Da kann ich leider nicht, ich muss [arbeiten].", "Ahí no puedo, tengo que trabajar."],
+   ["Was hältst du davon?", "¿Qué te parece?"],
+   ["Gute Idee! Das passt mir gut.", "¡Buena idea! Me viene bien."],
+   ["Also, wir treffen uns um [halb fünf] am [Bahnhof].", "Entonces quedamos a las cuatro y media en la estación."]
+  ]
+ }
+]
