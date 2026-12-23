@@ -1,0 +1,754 @@
+{
+ "level": "a1",
+ "n": 3,
+ "title": "Modelltest 3",
+ "hoeren": [
+  {
+   "es": "Conversaciones cortas",
+   "intro": "Escucha seis conversaciones cortas y elige a, b o c.",
+   "plays": 2,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "f1",
+       "Sag mal, wo ist mein Schlüssel?"
+      ],
+      [
+       "m1",
+       "Auf dem Tisch?"
+      ],
+      [
+       "f1",
+       "Nein, da liegt nur meine Brille."
+      ],
+      [
+       "m1",
+       "Schau mal in deiner Jacke."
+      ],
+      [
+       "f1",
+       "Ja, da ist er! Danke."
+      ]
+     ],
+     "items": [
+      [
+       "Wo ist der Schlüssel?",
+       [
+        "In der Jacke",
+        "Auf dem Tisch",
+        "In der Tasche"
+       ],
+       0,
+       "En la mesa solo están las gafas."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Wie war dein Urlaub in den Bergen?"
+      ],
+      [
+       "f2",
+       "Schön, aber es hat viel geregnet."
+      ],
+      [
+       "m2",
+       "Oh je. Und kalt?"
+      ],
+      [
+       "f2",
+       "Nein, es war warm. Nur leider keine Sonne."
+      ]
+     ],
+     "items": [
+      [
+       "Wie war das Wetter?",
+       [
+        "Es war kalt.",
+        "Es war sonnig.",
+        "Es hat geregnet."
+       ],
+       2,
+       "Ni frío ni sol: llovió mucho."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Zahlen, bitte!"
+      ],
+      [
+       "m2",
+       "Gern. Zweimal Suppe und zwei Wasser, das macht zusammen einundzwanzig Euro."
+      ],
+      [
+       "f1",
+       "Hier sind fünfundzwanzig. Stimmt so."
+      ],
+      [
+       "m2",
+       "Vielen Dank!"
+      ]
+     ],
+     "items": [
+      [
+       "Was kostet das Essen?",
+       [
+        "25 Euro",
+        "21 Euro",
+        "12 Euro"
+       ],
+       1,
+       "Cuesta 21; da 25 con propina."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Deine Schwester sieht nett aus. Wie alt ist sie?"
+      ],
+      [
+       "f2",
+       "Das ist nicht meine Schwester, das ist meine Mutter!"
+      ],
+      [
+       "m1",
+       "Wirklich?"
+      ],
+      [
+       "f2",
+       "Ja, das Foto ist alt."
+      ]
+     ],
+     "items": [
+      [
+       "Wer ist auf dem Foto?",
+       [
+        "Die Schwester",
+        "Die Freundin",
+        "Die Mutter"
+       ],
+       2,
+       "„Das ist meine Mutter!“"
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f2",
+       "Kann ich Ihnen helfen?"
+      ],
+      [
+       "m2",
+       "Ja, ich suche Schuhe. Größe dreiundvierzig."
+      ],
+      [
+       "f2",
+       "Welche Farbe? Braun haben wir nicht mehr."
+      ],
+      [
+       "m2",
+       "Dann bitte in Schwarz."
+      ]
+     ],
+     "items": [
+      [
+       "Welche Schuhe möchte der Mann?",
+       [
+        "Schwarze",
+        "Braune",
+        "Weiße"
+       ],
+       0,
+       "Marrones ya no quedan."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Der Deutschkurs beginnt um neun, oder?"
+      ],
+      [
+       "m1",
+       "Heute nicht. Die Lehrerin kommt später, wir fangen erst um Viertel vor zehn an."
+      ],
+      [
+       "f1",
+       "Gut, dann trinken wir noch einen Kaffee."
+      ]
+     ],
+     "items": [
+      [
+       "Wann beginnt der Kurs heute?",
+       [
+        "Um 9.00 Uhr",
+        "Um 9.45 Uhr",
+        "Um 10.15 Uhr"
+       ],
+       1,
+       "Viertel vor zehn = 9.45."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Avisos por megafonía",
+   "intro": "Escucha cuatro avisos. ¿La frase es correcta o falsa?",
+   "plays": 1,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "m2",
+       "Achtung, eine Information für alle Besucher: Heute um fünfzehn Uhr beginnt im ersten Stock eine Führung für Kinder. Die Führung kostet nichts."
+      ]
+     ],
+     "items": [
+      [
+       "Die Führung für Kinder ist kostenlos.",
+       "rf",
+       true,
+       "„Kostet nichts“ = kostenlos."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Der Fahrer des roten Autos mit der Nummer K A drei sieben eins: Bitte kommen Sie zum Parkplatz. Ihr Licht ist an."
+      ]
+     ],
+     "items": [
+      [
+       "Der Fahrer hat das Licht nicht ausgemacht.",
+       "rf",
+       true,
+       "„Ihr Licht ist an“: la luz está encendida."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Willkommen in Zürich. Es ist jetzt zehn Uhr dreißig, das Wetter ist sonnig bei acht Grad. Ihre Koffer bekommen Sie an Band vier."
+      ]
+     ],
+     "items": [
+      [
+       "In Zürich regnet es.",
+       "rf",
+       false,
+       "Hace sol, ocho grados."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f2",
+       "Liebe Fahrgäste, dieser Zug endet hier. Bitte alle aussteigen. Der nächste Zug nach Potsdam fährt in zwölf Minuten von Gleis zwei."
+      ]
+     ],
+     "items": [
+      [
+       "Die Fahrgäste können im Zug bleiben.",
+       "rf",
+       false,
+       "Todos deben bajar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Mensajes de teléfono",
+   "intro": "Escucha cinco mensajes de teléfono y elige a, b o c.",
+   "plays": 2,
+   "preview": 15,
+   "blocks": [
+    {
+     "script": [
+      [
+       "f1",
+       "Hallo Nils, hier ist Vera. Ich habe zwei Karten für das Fußballspiel am Mittwoch. Kommst du mit? Ruf mich bitte heute Abend an, morgen bin ich nicht zu Hause."
+      ]
+     ],
+     "items": [
+      [
+       "Wann soll Nils anrufen?",
+       [
+        "Heute Abend",
+        "Morgen",
+        "Am Mittwoch"
+       ],
+       0,
+       "Mañana no está; el partido es el miércoles."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m2",
+       "Guten Tag, Frau Roth. Hier ist das Möbelhaus Meier. Der Schrank ist da, wir bringen ihn am Donnerstag. Das Bett kommt erst nächste Woche. Und die Lampe können Sie bei uns abholen."
+      ]
+     ],
+     "items": [
+      [
+       "Was kommt am Donnerstag?",
+       [
+        "Das Bett",
+        "Der Schrank",
+        "Die Lampe"
+       ],
+       1,
+       "La cama, la semana que viene; la lámpara se recoge."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f2",
+       "Hallo Schatz! Ich bin noch in der Stadt. Ich nehme jetzt nicht den Bus, der ist gerade weg. Ich fahre mit dem Taxi. In zehn Minuten bin ich da. Kochst du schon mal?"
+      ]
+     ],
+     "items": [
+      [
+       "Wie kommt die Frau nach Hause?",
+       [
+        "Mit dem Bus",
+        "Zu Fuß",
+        "Mit dem Taxi"
+       ],
+       2,
+       "El autobús se le acaba de ir."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "m1",
+       "Guten Tag, hier spricht Peter Kunz von der Firma Alba. Meine neue Nummer ist null drei null, sieben sieben zwei, vier fünf. Die alte Nummer geht nicht mehr. Vielen Dank."
+      ]
+     ],
+     "items": [
+      [
+       "Wie ist die neue Nummer von Herrn Kunz?",
+       [
+        "030 772 45",
+        "030 727 45",
+        "030 772 54"
+       ],
+       0,
+       "sieben sieben zwei, vier fünf."
+      ]
+     ]
+    },
+    {
+     "script": [
+      [
+       "f1",
+       "Hallo Mark, hier ist Julia. Danke, die Party war super! Ich habe aber etwas vergessen: Meine Jacke habe ich, aber mein Schirm ist noch bei dir. Kannst du ihn am Montag ins Büro mitbringen?"
+      ]
+     ],
+     "items": [
+      [
+       "Was hat Julia vergessen?",
+       [
+        "Ihre Tasche",
+        "Ihre Jacke",
+        "Ihren Schirm"
+       ],
+       2,
+       "La chaqueta la tiene; falta el paraguas."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lesen": [
+  {
+   "es": "Dos cartas o correos",
+   "intro": "Lee los dos textos. ¿Las frases son correctas o falsas?",
+   "blocks": [
+    {
+     "text": "Liebe Mama, lieber Papa,\n\nviele Grüße aus Wien! Mir geht es sehr gut. Der Deutschkurs ist von Montag bis Donnerstag, am Freitag habe ich frei. In meiner Gruppe sind Leute aus Brasilien und Polen. Wir sind jetzt gute Freunde und gehen oft zusammen ins Café.\n\nIch habe auch eine gute Nachricht: Im August arbeite ich hier in einer Eisdiele. Ich komme also erst im September nach Hause.\n\nViele Küsse\nAna",
+     "style": "mail",
+     "items": [
+      [
+       "Ana hat im Deutschkurs neue Freunde gefunden.",
+       "rf",
+       true,
+       "Conoce a gente de Brasil y Polonia con la que sale."
+      ],
+      [
+       "Der Kurs ist jeden Tag.",
+       "rf",
+       false,
+       "Solo de lunes a jueves."
+      ],
+      [
+       "Ana kommt im August nach Hause.",
+       "rf",
+       false,
+       "Se queda en agosto a trabajar y vuelve en septiembre."
+      ]
+     ]
+    },
+    {
+     "text": "Sehr geehrte Familie Kern,\n\ndanke für Ihre E-Mail. Die Wohnung in der Schillerstraße ist noch frei. Sie hat drei Zimmer, ist 75 Quadratmeter groß und liegt im vierten Stock. Die Miete ist 890 Euro. Möchten Sie die Wohnung sehen? Es geht am Dienstag um 17 Uhr. Am Wochenende habe ich leider keine Zeit.\n\nMit freundlichen Grüßen\nDaniel Vogt",
+     "style": "mail",
+     "items": [
+      [
+       "Familie Kern kann die Wohnung am Dienstag ansehen.",
+       "rf",
+       true,
+       "„Am Dienstag um 17 Uhr.“"
+      ],
+      [
+       "Die Wohnung hat vier Zimmer.",
+       "rf",
+       false,
+       "Tiene tres habitaciones; está en el cuarto piso."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Elegir la web adecuada",
+   "intro": "Lee cada situación y las dos webs. ¿Dónde encuentras la información?",
+   "blocks": [
+    {
+     "text": "www.deutsch-am-abend.example\nKurse in Wien · Mo und Mi 18–20 Uhr\n\nwww.sommer-deutsch.example\nIntensivkurse in Graz · täglich 9–13 Uhr",
+     "style": "web",
+     "items": [
+      [
+       "Sie möchten in Wien einen Abendkurs für Deutsch machen.",
+       [
+        "www.deutsch-am-abend.example",
+        "www.sommer-deutsch.example"
+       ],
+       0,
+       "Viena y por la tarde."
+      ]
+     ]
+    },
+    {
+     "text": "www.pc-reparatur.example\nComputer kaputt? Wir helfen. Mo–Fr\n\nwww.stadtbibliothek.example\nBücher, Zeitungen, 20 Computer · Sa/So geöffnet",
+     "style": "web",
+     "items": [
+      [
+       "Sie haben keinen Computer und brauchen am Wochenende einen in der Stadt.",
+       [
+        "www.pc-reparatur.example",
+        "www.stadtbibliothek.example"
+       ],
+       1,
+       "La biblioteca abre sábado y domingo."
+      ]
+     ]
+    },
+    {
+     "text": "www.minijobs.example\nArbeit für wenige Stunden: Café, Garten, Büro\n\nwww.karriere-chef.example\nJobs für Manager · Vollzeit",
+     "style": "web",
+     "items": [
+      [
+       "Sie suchen einen Job für zwei Tage pro Woche.",
+       [
+        "www.minijobs.example",
+        "www.karriere-chef.example"
+       ],
+       0,
+       "Vollzeit es jornada completa."
+      ]
+     ]
+    },
+    {
+     "text": "www.fahrrad-shop.example\nRäder, Helme, Taschen\n\nwww.donau-radweg.example\nKarten, Etappen, Übernachtung",
+     "style": "web",
+     "items": [
+      [
+       "Sie möchten mit dem Fahrrad von Passau nach Wien fahren und suchen Hotels.",
+       [
+        "www.fahrrad-shop.example",
+        "www.donau-radweg.example"
+       ],
+       1,
+       "Übernachtung: dónde dormir."
+      ]
+     ]
+    },
+    {
+     "text": "www.handy-ankauf.example\nWir kaufen Ihr altes Telefon\n\nwww.handy-neu.example\nDie neuesten Handys ab 99 Euro",
+     "style": "web",
+     "items": [
+      [
+       "Sie möchten Ihr altes Handy verkaufen.",
+       [
+        "www.handy-ankauf.example",
+        "www.handy-neu.example"
+       ],
+       0,
+       "Ankauf: compran tu móvil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "es": "Carteles",
+   "intro": "Lee los carteles. ¿La frase es correcta o falsa?",
+   "blocks": [
+    {
+     "title": "In der Bibliothek",
+     "text": "Bitte leise sprechen!\nHandys ausmachen.",
+     "style": "sign",
+     "items": [
+      [
+       "Sie dürfen hier telefonieren.",
+       "rf",
+       false,
+       "Hay que apagar el móvil."
+      ]
+     ]
+    },
+    {
+     "title": "An der Kasse",
+     "text": "Hier nur Kartenzahlung.",
+     "style": "sign",
+     "items": [
+      [
+       "Sie können hier nicht bar bezahlen.",
+       "rf",
+       true,
+       "Solo tarjeta."
+      ]
+     ]
+    },
+    {
+     "title": "Im Kindergarten",
+     "text": "Am Freitag Sommerfest! Die Kinder bleiben bis 18 Uhr.",
+     "style": "sign",
+     "items": [
+      [
+       "Am Freitag gibt es ein Fest.",
+       "rf",
+       true,
+       "Sommerfest: fiesta de verano."
+      ]
+     ]
+    },
+    {
+     "title": "An der Apotheke",
+     "text": "Mo, Di, Do, Fr 8–18 Uhr\nMi und Sa 8–13 Uhr",
+     "style": "sign",
+     "items": [
+      [
+       "Am Mittwochnachmittag ist die Apotheke geöffnet.",
+       "rf",
+       false,
+       "Miércoles, solo hasta las 13."
+      ]
+     ]
+    },
+    {
+     "title": "Im Hotel",
+     "text": "Frühstück 7–10 Uhr im Erdgeschoss.\nAm Sonntag bis 11 Uhr.",
+     "style": "sign",
+     "items": [
+      [
+       "Am Sonntag kann man um halb elf noch frühstücken.",
+       "rf",
+       true,
+       "halb elf = 10.30, y el domingo es hasta las 11."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "es": "Formulario",
+   "type": "form",
+   "intro": "Lee el texto y completa los cinco datos que faltan en el formulario.",
+   "text": "Ihre Kollegin Amira Haddad kommt aus Marokko. Sie möchte mit ihrem Mann und ihren zwei Kindern eine Reise nach Bremen machen. Die Familie kommt am 3. August an und bleibt fünf Nächte. Amira spricht Französisch und Deutsch. Sie möchte mit Kreditkarte bezahlen. Die Familie fährt mit dem Zug, sie braucht also keinen Parkplatz.\n\nHelfen Sie Amira und füllen Sie das Formular aus.",
+   "title": "Reservierung: Hotel am Fluss",
+   "fields": [
+    [
+     "Familienname:",
+     "Haddad",
+     0
+    ],
+    [
+     "Vorname:",
+     "Amira",
+     0
+    ],
+    [
+     "Zahl der Kinder:",
+     [
+      "2",
+      "zwei"
+     ],
+     1
+    ],
+    [
+     "Ankunft am:",
+     [
+      "3. August",
+      "3.8.",
+      "03.08.",
+      "3.8",
+      "dritter August"
+     ],
+     1
+    ],
+    [
+     "Zahl der Nächte:",
+     [
+      "5",
+      "fünf"
+     ],
+     1
+    ],
+    [
+     "Parkplatz (ja / nein):",
+     "nein",
+     1
+    ],
+    [
+     "Bezahlung:",
+     [
+      "Kreditkarte",
+      "mit Kreditkarte",
+      "Karte"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "es": "Correo corto",
+   "type": "write",
+   "intro": "Escribe un correo corto.",
+   "prompt": "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie an Ihre Lehrerin, Frau Simon.",
+   "points": [
+    "Warum schreiben Sie?",
+    "Sagen Sie: Wann kommen Sie wieder?",
+    "Fragen Sie nach den Hausaufgaben."
+   ],
+   "words": [
+    30,
+    30
+   ],
+   "model": "Liebe Frau Simon,\n\nich kann morgen leider nicht zum Kurs kommen. Ich bin krank und habe Fieber. Am Montag bin ich wieder da. Was sind die Hausaufgaben? Können Sie mir bitte eine E-Mail schreiben?\n\nVielen Dank und viele Grüße\nJavier Moreno"
+  }
+ ],
+ "sprechen": [
+  {
+   "es": "Presentarse",
+   "intro": "Te presentas con ayuda de las palabras de la tarjeta. Después te piden deletrear una palabra y decir un número.",
+   "steps": [
+    {
+     "do": "Preséntate. Di al menos cinco cosas.",
+     "sec": 60,
+     "model": "Guten Tag, ich bin Marta Gil. Ich bin 45 Jahre alt und komme aus Spanien. Seit zwei Jahren wohne ich in Bilbao. Ich spreche Spanisch und ein bisschen Deutsch. Von Beruf bin ich Verkäuferin. Meine Hobbys sind Kochen und Reisen.",
+     "hear": "Guten Tag. Würden Sie sich bitte vorstellen?",
+     "show": "Name?\nAlter?\nLand?\nWohnort?\nSprachen?\nBeruf?\nHobby?"
+    },
+    {
+     "do": "Deletrea.",
+     "sec": 25,
+     "model": "M – A – R – T – A",
+     "hear": "Können Sie bitte Ihren Vornamen buchstabieren?"
+    },
+    {
+     "do": "Di el número cifra a cifra. Puedes inventarlo.",
+     "sec": 25,
+     "model": "Null eins fünf eins, sechs null zwei, acht acht.",
+     "hear": "Nennen Sie bitte Ihre Handynummer."
+    }
+   ]
+  },
+  {
+   "es": "Preguntar y responder",
+   "intro": "Preguntas a tu compañero con la palabra de la tarjeta y luego respondes a su pregunta.",
+   "steps": [
+    {
+     "do": "Haz una pregunta a tu compañero con esta tarjeta.",
+     "sec": 20,
+     "model": "Wie viele Zimmer hat Ihre Wohnung?",
+     "show": "Thema: Wohnen\n\nZimmer"
+    },
+    {
+     "do": "Tu compañero te pregunta. Responde.",
+     "sec": 20,
+     "model": "Nein, aber ich habe einen Balkon mit vielen Blumen.",
+     "hear": "Haben Sie einen Garten?"
+    },
+    {
+     "do": "Haz una pregunta a tu compañero con esta tarjeta.",
+     "sec": 20,
+     "model": "Wohin fahren Sie im Urlaub?",
+     "show": "Thema: Reisen\n\nUrlaub"
+    },
+    {
+     "do": "Tu compañero te pregunta. Responde.",
+     "sec": 20,
+     "model": "Ja, das ist bequem und ich kann lesen.",
+     "hear": "Fahren Sie gern mit dem Zug?"
+    }
+   ]
+  },
+  {
+   "es": "Pedir y reaccionar",
+   "intro": "Pides algo a tu compañero con la tarjeta y luego reaccionas a lo que te pide él.",
+   "steps": [
+    {
+     "do": "Pide algo con esta tarjeta.",
+     "sec": 20,
+     "model": "Ich hätte gern ein Brot, bitte.",
+     "show": "Brot"
+    },
+    {
+     "do": "Tu compañero te pide algo. Reacciona.",
+     "sec": 20,
+     "model": "Ja, natürlich. Ich sage es noch einmal langsam.",
+     "hear": "Ich verstehe das nicht. Können Sie das bitte noch einmal sagen?"
+    },
+    {
+     "do": "Pide algo con esta tarjeta.",
+     "sec": 20,
+     "model": "Können Sie bitte die Tür aufmachen? Es ist sehr warm.",
+     "show": "Tür (auf)"
+    },
+    {
+     "do": "Tu compañero te pide algo. Reacciona.",
+     "sec": 20,
+     "model": "Es ist halb vier.",
+     "hear": "Wie spät ist es, bitte?"
+    }
+   ]
+  }
+ ]
+}
