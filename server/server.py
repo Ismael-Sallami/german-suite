@@ -143,7 +143,8 @@ def grade(p):
         raise ValueError("Petición incompleta")
     p["response"] = p["response"][:6000]
     prompt = build_prompt(p)
-    for name in graders():
+    chosen = p.get("grader")
+    for name in [chosen] if chosen in graders() else graders():
         with tempfile.TemporaryDirectory() as cwd:
             try:
                 r = run_grader(name, prompt, cwd)
@@ -203,7 +204,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.reply(403, {"error": "Origen no permitido"})
         if self.path == "/api/health":
             g = graders()
-            return self.reply(200, {"grader": NAMES[g[0]] if g else None, "whisper": has_whisper()})
+            return self.reply(200, {"grader": NAMES[g[0]] if g else None, "graders": [{"id": x, "name": NAMES[x]} for x in g], "whisper": has_whisper()})
         return super().do_GET()
 
     def do_POST(self):

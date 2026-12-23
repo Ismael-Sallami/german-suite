@@ -17,7 +17,9 @@ Alemán de cero a B1, con vídeos, gramática, vocabulario y simulacros con el f
 - **Tarjetas:** repaso espaciado (1, 2, 4, 8, 16 y 32 días), escribiendo la palabra con su artículo.
 - **Practicar por partes:** cualquier Teil del examen, sin reloj, con explicación de cada respuesta y transcripción del audio.
 - **Simulacro:** tiempos oficiales, audio que suena las veces que toca y no se puede parar, grabación de Sprechen y nota con el baremo oficial.
-- **Progreso:** se guarda en tu navegador. Puedes descargar una copia.
+- **Micrófono:** prueba antes de hablar, nivel en directo y aviso si una grabación sale cortada.
+- **Tu propia IA:** un botón copia el prompt de corrección, con el baremo, para pegarlo en ChatGPT, Claude o Gemini.
+- **Progreso:** fecha de examen con ritmo semanal, historial y tus respuestas corregidas. Se guarda en tu navegador y puedes descargar una copia.
 
 ## Corrección con IA (opcional, solo en local)
 

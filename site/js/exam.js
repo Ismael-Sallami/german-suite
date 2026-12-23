@@ -3,11 +3,13 @@ import { $, $$, esc, mmss, sleep, store, toast, words, exam, health, playFile, s
 import { SPEC, MODS, MODS_ES, modulePoints, verdict } from "./spec.js";
 import { item, choiceHTML, matchHTML, mark, keysHTML, wireKeys } from "./quiz.js";
 import { same } from "./util.js";
+import { micReady, micLevel, startRecording, closeMic } from "./mic.js";
+import { aiBox } from "./prompt.js";
 
 const app = () => $("#app");
 let alive = 0; // cambia al salir de la página: corta relojes, audios y grabaciones pendientes
 let cleanup = [];
-export function leaveExam() { alive++; stopAudio(); cleanup.forEach((f) => f()); cleanup = []; }
+export function leaveExam() { alive++; stopAudio(); closeMic(); cleanup.forEach((f) => f()); cleanup = []; }
 export const examBusy = () => cleanup.length > 0;
 
 const audioSrc = (l, n, t, b) => `audio/${l}/e${n}/h${t + 1}-${b + 1}.mp3`;
@@ -75,8 +77,8 @@ export async function teilPage(l, n, m, ti) {
     $("#end button").onclick = () => { const v = readWrite(body, ex, ti); if (!Object.values(v).some((x) => String(x).trim())) { toast("Escribe tu respuesta primero."); return; } $("#end").remove(); assessWrite(body, ex, ti, v, (p, max) => { save(p, max); body.insertAdjacentHTML("beforeend", `<div class="row">${nextLink}<a class="btn lite" href="#/${l}/exam/${n}">Volver al examen</a></div>`); }); };
   } else {
     const token = alive;
-    body.innerHTML = `<div class="panel stack"><p>${esc(ex[m][ti].intro)}</p><p class="soft">Se graba en tu navegador para que te escuches después. La grabación no sale de tu ordenador.</p><div><button class="btn go">Empezar</button></div></div>`;
-    $("button", body).onclick = async () => { const rec = await speakTask(body, ex, ti, token, true); if (token !== alive) return; assessSpeak(body, ex, ti, rec, (p, max) => { save(p, max); body.insertAdjacentHTML("beforeend", `<div class="row">${nextLink}<a class="btn lite" href="#/${l}/exam/${n}">Volver al examen</a></div>`); }); };
+    body.innerHTML = `<div class="panel stack"><p>${esc(ex[m][ti].intro)}</p><p class="soft">Se graba en tu navegador para que te escuches después. La grabación no sale de tu ordenador, salvo que la compartas tú.</p><div><button class="btn go">Empezar</button></div></div>`;
+    $("button", body).onclick = async () => { await micCheck(body, token); if (token !== alive) return; const rec = await speakTask(body, ex, ti, token, true); if (token !== alive) return; assessSpeak(body, ex, ti, rec, (p, max) => { save(p, max); body.insertAdjacentHTML("beforeend", `<div class="row">${nextLink}<a class="btn lite" href="#/${l}/exam/${n}">Volver al examen</a></div>`); }); };
   }
   window.scrollTo(0, 0);
 }
@@ -109,17 +111,41 @@ function assessWrite(root, ex, ti, v, done) {
 
 // ---------------------------------------------------------------- hablar
 async function record(sec, token, onTick) {
-  let stream; try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { stream = null; }
-  if (token !== alive) { stream?.getTracks().forEach((t) => t.stop()); return null; }
-  let mr = null; const chunks = [];
-  if (stream && window.MediaRecorder) { mr = new MediaRecorder(stream); mr.ondataavailable = (e) => e.data.size && chunks.push(e.data); mr.start(); }
+  const ok = noMic ? false : await micReady();
+  if (token !== alive) { closeMic(); return null; }
+  const mr = ok ? startRecording() : null, meter = { v: 0 }, off = mr ? micLevel((v) => (meter.v = v)) : () => {};
   let stop = false; const finish = () => (stop = true); cleanup.push(finish);
   const end = Date.now() + sec * 1000;
-  while (!stop && Date.now() < end) { onTick((end - Date.now()) / 1000, !!mr, finish); await sleep(200); }
-  cleanup = cleanup.filter((f) => f !== finish);
-  if (mr) { await new Promise((r) => { mr.onstop = r; mr.stop(); }); }
-  stream?.getTracks().forEach((t) => t.stop());
-  return chunks.length ? new Blob(chunks, { type: mr.mimeType }) : null;
+  while (!stop && Date.now() < end) { onTick((end - Date.now()) / 1000, !!mr, finish, meter.v); await sleep(120); }
+  cleanup = cleanup.filter((f) => f !== finish); off();
+  if (!mr) return null;
+  const { blob, cut } = await mr.stop();
+  if (cut && token === alive) toast("La grabación ha salido cortada: el micrófono dejó de enviar audio. Revísalo.");
+  return blob;
+}
+let noMic = false; // la persona ha elegido seguir sin micrófono
+/** Prueba de micrófono antes de hablar: graba unos segundos y deja escucharse. */
+async function micCheck(root, token) {
+  noMic = false;
+  for (;;) {
+    root.innerHTML = `<section class="panel stack"><h2>Prueba de micrófono</h2><p>Di algo en voz alta, por ejemplo: <span lang="de">«Guten Tag, ich lerne Deutsch.»</span> La barra tiene que moverse.</p><div class="meter"><i data-lvl style="width:0"></i></div><p data-msg class="soft" role="status">Permite el micrófono si el navegador lo pide.</p><div class="row" data-acts></div></section>`;
+    const msg = $("[data-msg]", root), acts = $("[data-acts]", root), ok = await micReady();
+    if (token !== alive) { closeMic(); return; }
+    let url = null;
+    if (ok) {
+      let max = 0; const mr = startRecording(), off = micLevel((v) => { max = Math.max(max, v); const l = $("[data-lvl]", root); if (l) l.style.width = `${Math.round(v * 100)}%`; });
+      for (let s = 5; s > 0 && token === alive; s--) { msg.textContent = `Grabando: ${s} s`; await sleep(1000); }
+      off(); const r = await mr?.stop(); if (token !== alive) return;
+      if (r?.blob) url = URL.createObjectURL(r.blob);
+      msg.textContent = !url ? "No se ha grabado nada. Prueba con otro micrófono u otro navegador." : max < .04 ? "Casi no se oye. Acércate, sube el volumen del micrófono o elige otro en el navegador." : "Escúchate. Si se oye bien, sigue.";
+    } else msg.textContent = "No hay acceso al micrófono. Permítelo en el candado de la barra de direcciones y prueba otra vez.";
+    acts.innerHTML = `${url ? `<audio controls src="${url}"></audio><button type="button" class="btn go" data-a="go">Seguir</button>` : ""}<button type="button" class="btn" data-a="again">Probar otra vez</button>${url ? "" : `<button type="button" class="btn lite" data-a="skip">Seguir sin micrófono</button>`}`;
+    const a = await new Promise((r) => { cleanup.push(() => r("exit")); $$("[data-a]", acts).forEach((b) => (b.onclick = () => r(b.dataset.a))); });
+    if (url) URL.revokeObjectURL(url);
+    if (token !== alive || a === "exit") return;
+    if (a === "skip") noMic = true;
+    if (a !== "again") return;
+  }
 }
 async function speakTask(root, ex, ti, token, practice) {
   const t = ex.sprechen[ti], recs = [];
@@ -128,7 +154,7 @@ async function speakTask(root, ex, ti, token, practice) {
     root.innerHTML = `<section class="stack"><h2>Teil ${ti + 1} · ${i + 1} de ${t.steps.length}</h2><p>${esc(s.do)}</p>${s.show ? `<div class="txt" lang="de" style="font-size:1.15rem">${esc(s.show)}</div>` : ""}${s.hear ? `<p class="soft" data-st>Escucha…</p>` : ""}<div class="panel row" data-rec></div></section>`;
     if (s.hear) { await playFile(`audio/${ex.level}/e${ex.n}/s${ti + 1}-${i + 1}.mp3`); if (token !== alive) return []; const st = $("[data-st]", root); if (st) st.innerHTML = practice ? `<span lang="de">«${esc(s.hear)}»</span>` : "Te toca."; }
     const box = $("[data-rec]", root);
-    const blob = await record(s.sec, token, (left, on, stop) => { if (!box.firstChild) { box.innerHTML = `<span class="rec"></span><b data-left></b><span>${on ? "Grabando" : "Sin micrófono: habla en voz alta igualmente"}</span><button type="button" class="btn sm">He terminado</button>`; $("button", box).onclick = stop; } $("[data-left]", box).textContent = mmss(left + 1); });
+    const blob = await record(s.sec, token, (left, on, stop, lvl) => { if (!box.firstChild) { box.innerHTML = `<span class="rec"></span><b data-left></b><span>${on ? "Grabando" : "Sin micrófono: habla en voz alta igualmente"}</span>${on ? `<span class="meter" style="flex:1;min-width:90px"><i data-lvl style="width:0"></i></span>` : ""}<button type="button" class="btn sm">He terminado</button>`; $("button", box).onclick = stop; } $("[data-left]", box).textContent = mmss(left + 1); if (on) $("[data-lvl]", box).style.width = `${Math.round(lvl * 100)}%`; });
     if (token !== alive) return [];
     recs.push(blob);
   }
@@ -144,13 +170,16 @@ function assessSpeak(root, ex, ti, recs, done) {
 const LABEL = { 3: ["Conseguido", "A medias", "No conseguido"], 5: ["A · Muy bien", "B · Bien", "C · Regular", "D · Flojo", "E · No conseguido"] };
 async function assess(root, job, done) {
   const cs = SPEC[job.level][job.mod][job.teil];
-  root.innerHTML = `<form class="panel stack"><h3>Puntúate con el baremo del examen</h3>${cs.map((c, i) => `<label class="row" style="justify-content:space-between"><span><b>${esc(c.name)}</b><br><span class="small soft">${esc(c.help)}</span></span><select name="c${i}" required><option value="">Elige</option>${c.scale.map((p, k) => `<option value="${p}" ${job.zero && k === c.scale.length - 1 ? "selected" : ""}>${LABEL[c.scale.length][k]} (${String(p).replace(".", ",")})</option>`).join("")}</select></label>`).join("")}<div class="row"><button class="btn go" data-save>Guardar puntuación</button><span data-ai></span></div><div data-fb class="stack"></div></form>`;
-  $("form", root).onsubmit = (e) => { e.preventDefault(); const v = cs.map((_, i) => Number($(`[name=c${i}]`, root).value)); const zero = v[0] === 0 && cs[0].name === "Tarea"; const p = zero ? (cs.at(-1).name.startsWith("Pron") ? v.at(-1) : 0) : v.reduce((a, b) => a + b, 0); const max = cs.reduce((a, c) => a + c.scale[0], 0); $$("select", root).forEach((s) => (s.disabled = true)); $("[data-save]", root).remove(); $("[data-ai]", root).innerHTML = `<b>${String(p).replace(".", ",")} de ${max} puntos</b>${zero ? " · Si la tarea no se cumple, el resto no puntúa." : ""}`; done(p, max); };
+  root.innerHTML = `<form class="panel stack"><h3>Puntúate con el baremo del examen</h3>${cs.map((c, i) => `<label class="row" style="justify-content:space-between"><span><b>${esc(c.name)}</b><br><span class="small soft">${esc(c.help)}</span></span><select name="c${i}" required><option value="">Elige</option>${c.scale.map((p, k) => `<option value="${p}" ${job.zero && k === c.scale.length - 1 ? "selected" : ""}>${LABEL[c.scale.length][k]} (${String(p).replace(".", ",")})</option>`).join("")}</select></label>`).join("")}<div class="row"><button class="btn go" data-save>Guardar puntuación</button><span data-ai></span></div><div data-fb class="stack"></div><div data-own></div></form>`;
+  if (!job.zero) aiBox($("[data-own]", root), job, cs);
+  let ai = null;
+  $("form", root).onsubmit = (e) => { e.preventDefault(); const v = cs.map((_, i) => Number($(`[name=c${i}]`, root).value)); const zero = v[0] === 0 && cs[0].name === "Tarea"; const p = zero ? (cs.at(-1).name.startsWith("Pron") ? v.at(-1) : 0) : v.reduce((a, b) => a + b, 0); const max = cs.reduce((a, c) => a + c.scale[0], 0); $$("select", root).forEach((s) => (s.disabled = true)); $("[data-save]", root).remove(); $("[data-ai]", root).innerHTML = `<b>${String(p).replace(".", ",")} de ${max} puntos</b>${zero ? " · Si la tarea no se cumple, el resto no puntúa." : ""}`; saveMine(job, p, max, ai); done(p, max); };
   const h = await health(); if (!h?.grader || job.zero) return;
   const slot = $("[data-ai]", root); if (!slot) return;
-  slot.innerHTML = `<button type="button" class="btn">Corregir con IA (${esc(h.grader)})</button>`;
+  const list = h.graders || [], pref = store.get("grader", "auto");
+  slot.innerHTML = `<span class="row"><button type="button" class="btn">Corregir con IA</button><select aria-label="Quién corrige"><option value="auto">Automático (${esc(h.grader)})</option>${list.map((g) => `<option value="${esc(g.id)}" ${g.id === pref ? "selected" : ""}>${esc(g.name)}</option>`).join("")}</select></span>`;
   $("button", slot).onclick = async () => {
-    const fb = $("[data-fb]", root); slot.textContent = "Corrigiendo… puede tardar un par de minutos."; const token = alive;
+    const fb = $("[data-fb]", root), grader = $("select", slot).value; store.set("grader", grader); slot.textContent = "Corrigiendo… puede tardar un par de minutos."; const token = alive;
     try {
       let response = job.response;
       if (job.recs) {
@@ -158,14 +187,26 @@ async function assess(root, job, done) {
         for (const [i, b] of job.recs.entries()) { if (!b) { parts.push(`[${i + 1}] (sin grabación)`); continue; } const r = await fetch("api/transcribe", { method: "POST", headers: { "Content-Type": b.type || "audio/webm" }, body: b }); const d = await r.json(); if (!r.ok) throw new Error(d.error); parts.push(`[${i + 1}] ${d.text}`); }
         response = parts.join("\n");
       }
-      const r = await fetch("api/grade", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ level: job.level, mod: job.mod, teil: job.teil, task: job.task, response, criteria: cs }) });
+      const r = await fetch("api/grade", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ level: job.level, mod: job.mod, teil: job.teil, task: job.task, response, criteria: cs, grader }) });
       const d = await r.json(); if (!r.ok) throw new Error(d.error || "Error del corrector");
       if (token !== alive) return;
+      ai = { response, corrected: d.corrected, errors: d.errors || [], tip: d.tip, by: d.grader };
+      if ($("[data-save]", root) == null) saveMine(job, null, null, ai);
       cs.forEach((c, i) => { const s = $(`[name=c${i}]`, root), g = d.criteria?.[i]; if (g && !s.disabled) s.value = String(c.scale.reduce((a, b) => (Math.abs(b - g.points) < Math.abs(a - g.points) ? b : a))); });
       slot.textContent = "Puntos propuestos arriba. Puedes cambiarlos.";
       fb.innerHTML = `${job.recs ? `<div class="txt" lang="de"><h3>Lo que se ha entendido</h3>${esc(response)}</div>` : ""}<div class="note">${esc(d.tip)}</div><ul>${(d.criteria || []).map((c) => `<li><b>${esc(c.name)}:</b> ${esc(c.reason)}</li>`).join("")}</ul>${d.errors?.length ? `<div class="scroll"><table><tr><th>Has puesto</th><th>Mejor</th><th>Por qué</th></tr>${d.errors.map((e) => `<tr><td lang="de">${esc(e.original)}</td><td lang="de"><b>${esc(e.correction)}</b></td><td>${esc(e.explanation)}</td></tr>`).join("")}</table></div>` : ""}<div class="txt" lang="de"><h3>Tu texto corregido</h3>${esc(d.corrected)}</div>`;
     } catch (err) { slot.textContent = `No se ha podido corregir: ${err.message}. Puntúate tú con el modelo delante.`; }
   };
+}
+
+/** Guarda la respuesta puntuada para «Mis respuestas». Los audios no se guardan. */
+let lastMine = null;
+function saveMine(job, pts, max, ai) {
+  const list = store.get("mine", []), old = lastMine?.job === job ? list.find((x) => x.ts === lastMine.ts) : null;
+  const text = ai?.response || job.response || "";
+  if (old) Object.assign(old, ai, pts != null ? { pts, max } : {}, { response: text });
+  else { if (!text.trim() || pts == null) return; const ts = Date.now(); lastMine = { job, ts }; list.push({ ts, l: job.level, mod: job.mod, teil: job.teil, task: job.mod === "schreiben" ? job.task.prompt : job.task.map((t) => t.instruction).join(" "), pts, max, ...ai, response: text }); }
+  store.set("mine", list.slice(-60));
 }
 
 // ---------------------------------------------------------------- simulacro
@@ -218,7 +259,7 @@ export async function mockPage(l, n) {
       msg("Fin del audio. Revisa y entrega."); $$(".block.now").forEach((x) => x.classList.remove("now"));
     }
     if (m === "sprechen") {
-      $(".clock time").textContent = ""; const recs = [];
+      $(".clock time").textContent = ""; const recs = []; await micCheck(box, token); if (token !== alive) return;
       for (let i = 0; i < ex[m].length; i++) { recs.push(await speakTask(box, ex, i, token, false)); if (token !== alive) return; }
       cleanup = []; root.innerHTML = `<h1>Corregir ${MODS[m]}</h1><div id="as" class="stack"></div>`; await assessAll(recs);
     }

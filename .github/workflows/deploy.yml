@@ -20,6 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node tests/check-site.mjs && node tests/check-content.mjs
+      # Misma versión en todos los archivos: el navegador no mezcla los nuevos con los de la caché.
+      - run: |
+          sed -i -E "s#(from \"\./[a-z]+\.js)\"#\1?v=${GITHUB_SHA::8}\"#g" site/js/*.js
+          sed -i -E "s#((src|href)=\"(js/app\.js|style\.css))\"#\1?v=${GITHUB_SHA::8}\"#g" site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
